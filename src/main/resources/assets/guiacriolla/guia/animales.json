@@ -82,6 +82,56 @@
       ],
       "entity": "faunacriolla:rana_dardo",
       "zoom": 1.5
+    },
+    {
+      "title": "guia.guiacriolla.animales.mono",
+      "text": "guia.guiacriolla.animales.mono.text",
+      "icons": [
+        "minecraft:apple",
+        "minecraft:wheat"
+      ],
+      "entity": "faunacriolla:mono_capuchino"
+    },
+    {
+      "title": "guia.guiacriolla.animales.pirana",
+      "text": "guia.guiacriolla.animales.pirana.text",
+      "icons": [
+        "faunacriolla:pirana_frita",
+        "minecraft:bone"
+      ],
+      "entity": "faunacriolla:pirana",
+      "zoom": 1.4
+    },
+    {
+      "title": "guia.guiacriolla.animales.anaconda",
+      "text": "guia.guiacriolla.animales.anaconda.text",
+      "icons": [
+        "faunacriolla:anaconda_leggings",
+        "faunacriolla:anaconda_skin",
+        "minecraft:chicken"
+      ],
+      "entity": "faunacriolla:anaconda",
+      "zoom": 0.4
+    },
+    {
+      "title": "guia.guiacriolla.animales.hormiguero",
+      "text": "guia.guiacriolla.animales.hormiguero.text",
+      "icons": [
+        "minecraft:spider_eye",
+        "minecraft:honeycomb"
+      ],
+      "entity": "faunacriolla:oso_hormiguero",
+      "zoom": 0.75
+    },
+    {
+      "title": "guia.guiacriolla.animales.colibri",
+      "text": "guia.guiacriolla.animales.colibri.text",
+      "icons": [
+        "minecraft:sugar",
+        "minecraft:poppy"
+      ],
+      "entity": "faunacriolla:colibri",
+      "zoom": 1.6
     }
   ]
 }
