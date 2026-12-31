@@ -51,6 +51,8 @@
   "guia.guiacriolla.vehiculos.drive.text": "Ponlo en el suelo y súbete con clic derecho. Se maneja con W, A, S y D.\n\n• Espacio: freno de mano. En curva, derrapa.\n• H: bocina.\n• R: radio.\n• Mayús: bajarse.\n\nQuien se sube primero conduce.",
   "guia.guiacriolla.vehiculos.fuel": "Combustible, baúl y color",
   "guia.guiacriolla.vehiculos.fuel.text": "• Clic derecho con carbón o carbón vegetal: combustible. Con 8 se llena el tanque.\n• Agacharse + clic derecho: baúl.\n• Clic derecho con un tinte: color.\n• Para recogerlo, golpéalo como a un bote.",
+  "guia.guiacriolla.vehiculos.upgrades": "Mejoras",
+  "guia.guiacriolla.vehiculos.upgrades.text": "Las vende el mecánico. Se montan con clic derecho:\n\n• Motor: 20 %% más rápido\n• Tanque: el doble\n• Baúl: 18 espacios\n• Llantas: mejor freno\n\nSe quedan puestas al recogerlo.",
   "guia.guiacriolla.vehiculos.moto": "Moto",
   "guia.guiacriolla.vehiculos.moto.text": "La más barata y la más rápida: 68 km/h. Lleva 2 personas y 9 espacios de carga.",
   "guia.guiacriolla.vehiculos.yipao": "Yipao",

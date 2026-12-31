@@ -51,6 +51,8 @@
   "guia.guiacriolla.vehiculos.drive.text": "Place it on the ground and right-click to get in. Drive with W, A, S and D.\n\n• Space: handbrake. In a curve, it drifts.\n• H: horn.\n• R: radio.\n• Shift: get out.\n\nWhoever gets in first drives.",
   "guia.guiacriolla.vehiculos.fuel": "Fuel, trunk and color",
   "guia.guiacriolla.vehiculos.fuel.text": "• Right-click with coal or charcoal: fuel. 8 fill the tank.\n• Sneak + right-click: trunk.\n• Right-click with a dye: color.\n• To pick it up, hit it like a boat.",
+  "guia.guiacriolla.vehiculos.upgrades": "Upgrades",
+  "guia.guiacriolla.vehiculos.upgrades.text": "The mechanic sells them. Right-click the vehicle to install one:\n\n• Engine: 20%% faster\n• Tank: twice the fuel\n• Trunk: 18 more slots\n• Tires: brakes and turns better\n\nThey stay on when you pick it up.",
   "guia.guiacriolla.vehiculos.moto": "Motorcycle",
   "guia.guiacriolla.vehiculos.moto.text": "The cheapest and the fastest: 68 km/h. Carries 2 people and 9 slots of cargo.",
   "guia.guiacriolla.vehiculos.yipao": "Yipao",

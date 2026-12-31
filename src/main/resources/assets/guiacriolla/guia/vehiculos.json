@@ -24,6 +24,16 @@
       ]
     },
     {
+      "title": "guia.guiacriolla.vehiculos.upgrades",
+      "text": "guia.guiacriolla.vehiculos.upgrades.text",
+      "icons": [
+        "garage:motor_reforzado",
+        "garage:tanque_grande",
+        "garage:baul_ampliado",
+        "garage:llantas_taco"
+      ]
+    },
+    {
       "title": "guia.guiacriolla.vehiculos.moto",
       "text": "guia.guiacriolla.vehiculos.moto.text",
       "icons": [
