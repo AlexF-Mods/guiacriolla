@@ -1,0 +1,31 @@
+{
+  "order": 30,
+  "icon": "minecraft:bell",
+  "title": "guia.guiacriolla.pueblos",
+  "requires": [
+    "pueblocriollo"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.pueblos.town",
+      "text": "guia.guiacriolla.pueblos.town.text",
+      "icons": [
+        "minecraft:cobblestone_stairs"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.pueblos.road",
+      "text": "guia.guiacriolla.pueblos.road.text",
+      "icons": [
+        "minecraft:campfire"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.pueblos.find",
+      "text": "guia.guiacriolla.pueblos.find.text",
+      "icons": [
+        "minecraft:spyglass"
+      ]
+    }
+  ]
+}

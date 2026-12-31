@@ -1,0 +1,70 @@
+{
+  "order": 10,
+  "icon": "comerciocriollo:peso_colombiano",
+  "title": "guia.guiacriolla.pesos",
+  "requires": [
+    "comerciocriollo"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.pesos.earn",
+      "text": "guia.guiacriolla.pesos.earn.text",
+      "icons": [
+        "comerciocriollo:peso_colombiano",
+        "minecraft:emerald"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.pesos.tendero",
+      "text": "guia.guiacriolla.pesos.tendero.text",
+      "icons": [
+        "comerciocriollo:ruana"
+      ],
+      "entity": "comerciocriollo:tendero"
+    },
+    {
+      "title": "guia.guiacriolla.pesos.ambulante",
+      "text": "guia.guiacriolla.pesos.ambulante.text",
+      "icons": [
+        "comerciocriollo:sombrero_vueltiao"
+      ],
+      "entity": "comerciocriollo:vendedor_ambulante"
+    },
+    {
+      "title": "guia.guiacriolla.pesos.mecanico",
+      "text": "guia.guiacriolla.pesos.mecanico.text",
+      "icons": [
+        "minecraft:iron_ingot"
+      ],
+      "entity": "comerciocriollo:mecanico"
+    },
+    {
+      "title": "guia.guiacriolla.pesos.panadera",
+      "text": "guia.guiacriolla.pesos.panadera.text",
+      "icons": [
+        "minecraft:egg"
+      ],
+      "entity": "comerciocriollo:panadera"
+    },
+    {
+      "title": "guia.guiacriolla.pesos.pescador",
+      "text": "guia.guiacriolla.pesos.pescador.text",
+      "icons": [
+        "minecraft:cod"
+      ],
+      "entity": "comerciocriollo:pescador"
+    },
+    {
+      "title": "guia.guiacriolla.pesos.artesana",
+      "text": "guia.guiacriolla.pesos.artesana.text",
+      "icons": [
+        "comerciocriollo:mochila_wayuu",
+        "comerciocriollo:mochila_wayuu",
+        "comerciocriollo:chiva_barro",
+        "comerciocriollo:mascara_marimonda",
+        "comerciocriollo:balsa_muisca"
+      ],
+      "entity": "comerciocriollo:artesana"
+    }
+  ]
+}

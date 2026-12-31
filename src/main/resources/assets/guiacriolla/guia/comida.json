@@ -1,0 +1,85 @@
+{
+  "order": 70,
+  "icon": "gastronomia:olla_barro",
+  "title": "guia.guiacriolla.comida",
+  "requires": [
+    "gastronomia"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.comida.wild",
+      "text": "guia.guiacriolla.comida.wild.text",
+      "icons": [
+        "gastronomia:maiz",
+        "gastronomia:coffee_cherry",
+        "gastronomia:lulo",
+        "gastronomia:maracuya",
+        "gastronomia:platano",
+        "gastronomia:yuca",
+        "gastronomia:mango"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.comida.farm",
+      "text": "guia.guiacriolla.comida.farm.text",
+      "icons": [
+        "minecraft:iron_hoe",
+        "gastronomia:semillas_lulo",
+        "gastronomia:semillas_maracuya",
+        "gastronomia:hijuelo_platano",
+        "gastronomia:mango_sapling"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.comida.pot",
+      "text": "guia.guiacriolla.comida.pot.text",
+      "icons": [
+        "gastronomia:olla_barro",
+        "minecraft:campfire",
+        "minecraft:water_bucket"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.comida.soups",
+      "text": "guia.guiacriolla.comida.soups.text",
+      "icons": [
+        "gastronomia:ajiaco",
+        "gastronomia:sancocho",
+        "gastronomia:caldo_costilla",
+        "gastronomia:aguapanela_caliente"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.comida.more",
+      "text": "guia.guiacriolla.comida.more.text",
+      "icons": [
+        "gastronomia:tamal",
+        "gastronomia:queso",
+        "gastronomia:bunuelo",
+        "gastronomia:arepa_huevo",
+        "gastronomia:tinto"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.comida.oven",
+      "text": "guia.guiacriolla.comida.oven.text",
+      "icons": [
+        "gastronomia:arepa",
+        "gastronomia:mazorca_asada",
+        "gastronomia:patacon",
+        "gastronomia:roasted_coffee_beans"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.comida.fight",
+      "text": "guia.guiacriolla.comida.fight.text",
+      "icons": [
+        "gastronomia:bandeja_paisa",
+        "gastronomia:empanada_aji",
+        "gastronomia:bon_bon_bum",
+        "gastronomia:chocoramo",
+        "gastronomia:aguardiente"
+      ]
+    }
+  ]
+}

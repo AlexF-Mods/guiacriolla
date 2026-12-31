@@ -1,0 +1,97 @@
+{
+  "order": 40,
+  "icon": "garage:car",
+  "title": "guia.guiacriolla.vehiculos",
+  "requires": [
+    "garage"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.vehiculos.drive",
+      "text": "guia.guiacriolla.vehiculos.drive.text",
+      "icons": [
+        "garage:car"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.vehiculos.fuel",
+      "text": "guia.guiacriolla.vehiculos.fuel.text",
+      "icons": [
+        "minecraft:charcoal",
+        "minecraft:coal",
+        "minecraft:red_dye",
+        "minecraft:blue_dye"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.vehiculos.moto",
+      "text": "guia.guiacriolla.vehiculos.moto.text",
+      "icons": [
+        "garage:motorcycle"
+      ],
+      "entity": "garage:motorcycle",
+      "zoom": 0.82
+    },
+    {
+      "title": "guia.guiacriolla.vehiculos.yipao",
+      "text": "guia.guiacriolla.vehiculos.yipao.text",
+      "icons": [
+        "garage:car"
+      ],
+      "entity": "garage:car",
+      "zoom": 0.8
+    },
+    {
+      "title": "guia.guiacriolla.vehiculos.twingo",
+      "text": "guia.guiacriolla.vehiculos.twingo.text",
+      "icons": [
+        "garage:twingo"
+      ],
+      "entity": "garage:twingo",
+      "zoom": 0.85
+    },
+    {
+      "title": "guia.guiacriolla.vehiculos.motocarro",
+      "text": "guia.guiacriolla.vehiculos.motocarro.text",
+      "icons": [
+        "garage:motocarro"
+      ],
+      "entity": "garage:motocarro",
+      "zoom": 0.9
+    },
+    {
+      "title": "guia.guiacriolla.vehiculos.motocarguero",
+      "text": "guia.guiacriolla.vehiculos.motocarguero.text",
+      "icons": [
+        "garage:motocarguero"
+      ],
+      "entity": "garage:motocarguero",
+      "zoom": 0.88
+    },
+    {
+      "title": "guia.guiacriolla.vehiculos.chiva",
+      "text": "guia.guiacriolla.vehiculos.chiva.text",
+      "icons": [
+        "garage:chiva"
+      ],
+      "entity": "garage:chiva",
+      "zoom": 0.85
+    },
+    {
+      "title": "guia.guiacriolla.vehiculos.chalupa",
+      "text": "guia.guiacriolla.vehiculos.chalupa.text",
+      "icons": [
+        "garage:chalupa"
+      ],
+      "entity": "garage:chalupa",
+      "zoom": 0.7
+    },
+    {
+      "title": "guia.guiacriolla.vehiculos.radio",
+      "text": "guia.guiacriolla.vehiculos.radio.text",
+      "icons": [
+        "minecraft:music_disc_cat"
+      ]
+    }
+  ]
+}

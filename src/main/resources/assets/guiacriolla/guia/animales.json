@@ -1,0 +1,87 @@
+{
+  "order": 60,
+  "icon": "faunacriolla:condor_feather",
+  "title": "guia.guiacriolla.animales",
+  "requires": [
+    "faunacriolla"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.animales.chiguiro",
+      "text": "guia.guiacriolla.animales.chiguiro.text",
+      "icons": [
+        "minecraft:sugar_cane",
+        "minecraft:melon_slice",
+        "minecraft:apple"
+      ],
+      "entity": "faunacriolla:chiguiro"
+    },
+    {
+      "title": "guia.guiacriolla.animales.jaguar",
+      "text": "guia.guiacriolla.animales.jaguar.text",
+      "icons": [
+        "minecraft:beef"
+      ],
+      "entity": "faunacriolla:jaguar",
+      "zoom": 0.72
+    },
+    {
+      "title": "guia.guiacriolla.animales.tucan",
+      "text": "guia.guiacriolla.animales.tucan.text",
+      "icons": [
+        "minecraft:melon_slice"
+      ],
+      "entity": "faunacriolla:tucan"
+    },
+    {
+      "title": "guia.guiacriolla.animales.manati",
+      "text": "guia.guiacriolla.animales.manati.text",
+      "icons": [
+        "minecraft:seagrass",
+        "minecraft:kelp",
+        "minecraft:lily_pad"
+      ],
+      "entity": "faunacriolla:manati",
+      "zoom": 0.5
+    },
+    {
+      "title": "guia.guiacriolla.animales.caiman",
+      "text": "guia.guiacriolla.animales.caiman.text",
+      "icons": [
+        "faunacriolla:caiman_boots",
+        "faunacriolla:caiman_scale"
+      ],
+      "entity": "faunacriolla:caiman",
+      "zoom": 0.8
+    },
+    {
+      "title": "guia.guiacriolla.animales.condor",
+      "text": "guia.guiacriolla.animales.condor.text",
+      "icons": [
+        "faunacriolla:condor_feather",
+        "minecraft:elytra"
+      ],
+      "entity": "faunacriolla:condor"
+    },
+    {
+      "title": "guia.guiacriolla.animales.oso",
+      "text": "guia.guiacriolla.animales.oso.text",
+      "icons": [
+        "minecraft:sweet_berries",
+        "minecraft:honeycomb"
+      ],
+      "entity": "faunacriolla:oso_anteojos"
+    },
+    {
+      "title": "guia.guiacriolla.animales.rana",
+      "text": "guia.guiacriolla.animales.rana.text",
+      "icons": [
+        "faunacriolla:poison_dart",
+        "faunacriolla:dart_toxin",
+        "minecraft:glass_bottle"
+      ],
+      "entity": "faunacriolla:rana_dardo",
+      "zoom": 1.5
+    }
+  ]
+}

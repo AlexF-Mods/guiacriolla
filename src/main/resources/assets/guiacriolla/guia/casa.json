@@ -1,0 +1,88 @@
+{
+  "order": 90,
+  "icon": "minecraft:oak_door",
+  "title": "guia.guiacriolla.casa",
+  "entries": [
+    {
+      "title": "guia.guiacriolla.casa.walls",
+      "text": "guia.guiacriolla.casa.walls.text",
+      "icons": [
+        "puebloyparamo:bahareque",
+        "puebloyparamo:bahareque_encalado",
+        "puebloyparamo:tapia_pisada",
+        "puebloyparamo:teja_barro",
+        "puebloyparamo:teja_envejecida"
+      ],
+      "requires": [
+        "puebloyparamo"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.casa.windows",
+      "text": "guia.guiacriolla.casa.windows.text",
+      "icons": [
+        "puebloyparamo:ventana_azul",
+        "puebloyparamo:puerta_tallada",
+        "puebloyparamo:puerta_roja",
+        "puebloyparamo:balcon_verde",
+        "puebloyparamo:maceta_geranios",
+        "puebloyparamo:farol_colonial"
+      ],
+      "requires": [
+        "puebloyparamo"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.casa.shutters",
+      "text": "guia.guiacriolla.casa.shutters.text",
+      "icons": [
+        "puebloyparamo:cortina_metalica",
+        "puebloyparamo:cortina_metalica_azul",
+        "puebloyparamo:cortina_metalica_verde",
+        "puebloyparamo:cortina_metalica_roja"
+      ],
+      "requires": [
+        "puebloyparamo"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.casa.furniture",
+      "text": "guia.guiacriolla.casa.furniture.text",
+      "icons": [
+        "homestead:chair",
+        "homestead:table",
+        "homestead:sofa",
+        "homestead:mecedora",
+        "homestead:silla_rimax_blanca",
+        "homestead:curtain"
+      ],
+      "requires": [
+        "homestead"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.casa.storage",
+      "text": "guia.guiacriolla.casa.storage.text",
+      "icons": [
+        "homestead:armario",
+        "homestead:drawer",
+        "homestead:nevera",
+        "homestead:televisor",
+        "homestead:lampara"
+      ],
+      "requires": [
+        "homestead"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.casa.hammock",
+      "text": "guia.guiacriolla.casa.hammock.text",
+      "icons": [
+        "homestead:hamaca"
+      ],
+      "requires": [
+        "homestead"
+      ]
+    }
+  ]
+}

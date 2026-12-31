@@ -1,0 +1,20 @@
+{
+  "order": 100,
+  "icon": "areatools:diamond_hammer",
+  "title": "guia.guiacriolla.herramientas",
+  "requires": [
+    "areatools"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.herramientas.tools",
+      "text": "guia.guiacriolla.herramientas.tools.text",
+      "icons": [
+        "areatools:iron_hammer",
+        "areatools:iron_excavator",
+        "areatools:diamond_hammer",
+        "areatools:diamond_excavator"
+      ]
+    }
+  ]
+}

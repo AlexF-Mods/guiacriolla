@@ -1,0 +1,112 @@
+{
+  "order": 50,
+  "icon": "mitosyfauna:soul_candle",
+  "title": "guia.guiacriolla.mitos",
+  "requires": [
+    "mitosyfauna"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.mitos.haunting",
+      "text": "guia.guiacriolla.mitos.haunting.text",
+      "icons": [
+        "mitosyfauna:soul_candle"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.mitos.call",
+      "text": "guia.guiacriolla.mitos.call.text",
+      "icons": [
+        "mitosyfauna:soul_candle",
+        "mitosyfauna:mohan_amulet",
+        "mitosyfauna:patasola_claw",
+        "mitosyfauna:llorona_tear",
+        "mitosyfauna:sombreron_hat",
+        "mitosyfauna:silbon_femur",
+        "mitosyfauna:madremonte_orchid"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.mitos.mohan",
+      "text": "guia.guiacriolla.mitos.mohan.text",
+      "icons": [
+        "mitosyfauna:mohan_amulet",
+        "mitosyfauna:tobacco"
+      ],
+      "entity": "mitosyfauna:mohan"
+    },
+    {
+      "title": "guia.guiacriolla.mitos.patasola",
+      "text": "guia.guiacriolla.mitos.patasola.text",
+      "icons": [
+        "mitosyfauna:patasola_claw",
+        "minecraft:lead"
+      ],
+      "entity": "mitosyfauna:patasola"
+    },
+    {
+      "title": "guia.guiacriolla.mitos.llorona",
+      "text": "guia.guiacriolla.mitos.llorona.text",
+      "icons": [
+        "mitosyfauna:llorona_tear",
+        "minecraft:candle"
+      ],
+      "entity": "mitosyfauna:llorona"
+    },
+    {
+      "title": "guia.guiacriolla.mitos.sombreron",
+      "text": "guia.guiacriolla.mitos.sombreron.text",
+      "icons": [
+        "mitosyfauna:sombreron_hat",
+        "minecraft:leather_helmet"
+      ],
+      "entity": "mitosyfauna:sombreron"
+    },
+    {
+      "title": "guia.guiacriolla.mitos.madremonte",
+      "text": "guia.guiacriolla.mitos.madremonte.text",
+      "icons": [
+        "mitosyfauna:madremonte_orchid",
+        "minecraft:oak_sapling"
+      ],
+      "entity": "mitosyfauna:madremonte",
+      "zoom": 0.55
+    },
+    {
+      "title": "guia.guiacriolla.mitos.silbon",
+      "text": "guia.guiacriolla.mitos.silbon.text",
+      "icons": [
+        "mitosyfauna:silbon_femur",
+        "minecraft:bone"
+      ],
+      "entity": "mitosyfauna:silbon"
+    },
+    {
+      "title": "guia.guiacriolla.mitos.candileja",
+      "text": "guia.guiacriolla.mitos.candileja.text",
+      "icons": [
+        "mitosyfauna:candileja_ember",
+        "minecraft:water_bucket"
+      ],
+      "entity": "mitosyfauna:candileja",
+      "zoom": 0.58
+    },
+    {
+      "title": "guia.guiacriolla.mitos.caiman",
+      "text": "guia.guiacriolla.mitos.caiman.text",
+      "icons": [
+        "mitosyfauna:caiman_flask",
+        "minecraft:bread"
+      ],
+      "entity": "mitosyfauna:hombre_caiman",
+      "zoom": 0.7
+    },
+    {
+      "title": "guia.guiacriolla.mitos.lairs",
+      "text": "guia.guiacriolla.mitos.lairs.text",
+      "icons": [
+        "minecraft:chest"
+      ]
+    }
+  ]
+}

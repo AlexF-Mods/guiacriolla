@@ -1,0 +1,63 @@
+{
+  "order": 80,
+  "icon": "musicacriolla:pico",
+  "title": "guia.guiacriolla.musica",
+  "requires": [
+    "musicacriolla"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.musica.pico",
+      "text": "guia.guiacriolla.musica.pico.text",
+      "icons": [
+        "musicacriolla:pico"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.musica.speakers",
+      "text": "guia.guiacriolla.musica.speakers.text",
+      "icons": [
+        "musicacriolla:bafle_bajos",
+        "musicacriolla:bafle_medios",
+        "musicacriolla:luces_pico"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.musica.discs",
+      "text": "guia.guiacriolla.musica.discs.text",
+      "icons": [
+        "musicacriolla:disco_cumbia",
+        "musicacriolla:disco_vallenato",
+        "musicacriolla:disco_porro",
+        "musicacriolla:disco_champeta",
+        "musicacriolla:disco_mapale",
+        "musicacriolla:disco_salsa",
+        "musicacriolla:disco_rap_local"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.musica.instruments",
+      "text": "guia.guiacriolla.musica.instruments.text",
+      "icons": [
+        "musicacriolla:acordeon",
+        "musicacriolla:gaita",
+        "musicacriolla:caja_vallenata",
+        "musicacriolla:guacharaca",
+        "musicacriolla:maracas"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.musica.stage",
+      "text": "guia.guiacriolla.musica.stage.text",
+      "icons": [
+        "musicacriolla:plano_tarima",
+        "musicacriolla:tarima",
+        "musicacriolla:cercha",
+        "musicacriolla:pantalla_led",
+        "musicacriolla:pendon",
+        "musicacriolla:cabeza_movil",
+        "musicacriolla:consola_dj"
+      ]
+    }
+  ]
+}

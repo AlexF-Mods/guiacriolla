@@ -1,0 +1,42 @@
+{
+  "order": 0,
+  "icon": "minecraft:compass",
+  "title": "guia.guiacriolla.inicio",
+  "entries": [
+    {
+      "title": "guia.guiacriolla.inicio.what",
+      "text": "guia.guiacriolla.inicio.what.text",
+      "icons": [
+        "guiacriolla:guia"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.inicio.recipes",
+      "text": "guia.guiacriolla.inicio.recipes.text",
+      "icons": [
+        "minecraft:crafting_table",
+        "minecraft:knowledge_book"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.inicio.first_day",
+      "text": "guia.guiacriolla.inicio.first_day.text",
+      "icons": [
+        "minecraft:map"
+      ],
+      "requires": [
+        "pueblocriollo",
+        "comerciocriollo",
+        "garage",
+        "mitosyfauna"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.inicio.goals",
+      "text": "guia.guiacriolla.inicio.goals.text",
+      "icons": [
+        "minecraft:writable_book"
+      ]
+    }
+  ]
+}

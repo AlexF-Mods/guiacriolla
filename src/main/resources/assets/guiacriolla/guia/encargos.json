@@ -1,0 +1,59 @@
+{
+  "order": 20,
+  "icon": "comerciocriollo:tablero_encargos",
+  "title": "guia.guiacriolla.encargos",
+  "requires": [
+    "comerciocriollo"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.encargos.board",
+      "text": "guia.guiacriolla.encargos.board.text",
+      "icons": [
+        "comerciocriollo:tablero_encargos"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.encargos.orders",
+      "text": "guia.guiacriolla.encargos.orders.text",
+      "icons": [
+        "minecraft:wheat"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.encargos.packages",
+      "text": "guia.guiacriolla.encargos.packages.text",
+      "icons": [
+        "comerciocriollo:paquete"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.encargos.travelers",
+      "text": "guia.guiacriolla.encargos.travelers.text",
+      "icons": [
+        "comerciocriollo:tiquete"
+      ],
+      "requires": [
+        "garage"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.encargos.cargo",
+      "text": "guia.guiacriolla.encargos.cargo.text",
+      "icons": [
+        "comerciocriollo:guacal"
+      ],
+      "requires": [
+        "garage"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.encargos.trust",
+      "text": "guia.guiacriolla.encargos.trust.text",
+      "icons": [
+        "minecraft:gold_ingot",
+        "comerciocriollo:sombrero_vueltiao"
+      ]
+    }
+  ]
+}
