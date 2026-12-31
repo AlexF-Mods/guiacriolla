@@ -14,6 +14,13 @@
       ]
     },
     {
+      "title": "guia.guiacriolla.pueblos.coffee_town",
+      "text": "guia.guiacriolla.pueblos.coffee_town.text",
+      "icons": [
+        "minecraft:jungle_sapling"
+      ]
+    },
+    {
       "title": "guia.guiacriolla.pueblos.road",
       "text": "guia.guiacriolla.pueblos.road.text",
       "icons": [
