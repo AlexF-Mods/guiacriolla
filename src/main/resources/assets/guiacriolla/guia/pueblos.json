@@ -21,6 +21,13 @@
       ]
     },
     {
+      "title": "guia.guiacriolla.pueblos.port_town",
+      "text": "guia.guiacriolla.pueblos.port_town.text",
+      "icons": [
+        "minecraft:tropical_fish"
+      ]
+    },
+    {
       "title": "guia.guiacriolla.pueblos.road",
       "text": "guia.guiacriolla.pueblos.road.text",
       "icons": [

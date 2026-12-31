@@ -4,7 +4,7 @@
 
 ### Añadido
 - La guía: un libro con índice y once capítulos sobre los mods del pack. Solo muestra los mods instalados.
-- Página del pueblo cafetero en el capítulo de pueblos.
+- Páginas del pueblo cafetero y del costero en el capítulo de pueblos.
 - Dibujos en vivo de los mitos, animales, comerciantes y vehículos.
 - Cada jugador recibe una guía la primera vez que entra. También se fabrica con un libro y tinte amarillo.
 - Las recetas del pack aparecen en el libro de recetas del juego.
