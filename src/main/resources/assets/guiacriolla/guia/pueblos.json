@@ -28,6 +28,13 @@
       ]
     },
     {
+      "title": "guia.guiacriolla.pueblos.desert_town",
+      "text": "guia.guiacriolla.pueblos.desert_town.text",
+      "icons": [
+        "minecraft:cactus"
+      ]
+    },
+    {
       "title": "guia.guiacriolla.pueblos.road",
       "text": "guia.guiacriolla.pueblos.road.text",
       "icons": [
