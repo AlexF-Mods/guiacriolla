@@ -1,0 +1,57 @@
+{
+  "order": 85,
+  "icon": "juegoscriollos:tejo",
+  "title": "guia.guiacriolla.juegos",
+  "requires": [
+    "juegoscriollos"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.juegos.tejo",
+      "text": "guia.guiacriolla.juegos.tejo.text",
+      "icons": [
+        "juegoscriollos:cancha_tejo",
+        "juegoscriollos:tejo"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.juegos.tejo_points",
+      "text": "guia.guiacriolla.juegos.tejo_points.text",
+      "icons": [
+        "juegoscriollos:mecha"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.juegos.rana",
+      "text": "guia.guiacriolla.juegos.rana.text",
+      "icons": [
+        "juegoscriollos:juego_rana",
+        "juegoscriollos:argolla"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.juegos.trompo",
+      "text": "guia.guiacriolla.juegos.trompo.text",
+      "icons": [
+        "juegoscriollos:trompo_rojo",
+        "juegoscriollos:trompo_azul",
+        "juegoscriollos:trompo_amarillo",
+        "juegoscriollos:trompo_verde"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.juegos.cometa",
+      "text": "guia.guiacriolla.juegos.cometa.text",
+      "icons": [
+        "juegoscriollos:cometa"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.juegos.friends",
+      "text": "guia.guiacriolla.juegos.friends.text",
+      "icons": [
+        "minecraft:gold_ingot"
+      ]
+    }
+  ]
+}

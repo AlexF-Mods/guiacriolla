@@ -2,8 +2,9 @@
 
 En el texto, un salto de línea es un párrafo nuevo y \\f pasa de página. Las cifras son las de la configuración por defecto de cada mod.
 """
-CC, FC, GA, GG, HS, MF, MC, PC, PP, AT = ("comerciocriollo", "faunacriolla", "garage", "gastronomia", "homestead",
-                                          "mitosyfauna", "musicacriolla", "pueblocriollo", "puebloyparamo", "areatools")
+CC, FC, GA, GG, HS, MF, MC, PC, PP, AT, JC = ("comerciocriollo", "faunacriolla", "garage", "gastronomia", "homestead",
+                                          "mitosyfauna", "musicacriolla", "pueblocriollo", "puebloyparamo", "areatools",
+                                          "juegoscriollos")
 
 
 def e(key, title, text, icons=(), entity=None, requires=(), zoom=None):
@@ -316,6 +317,32 @@ CHAPTERS = [
           ("Arma un escenario de 29 × 9 bloques con las piezas que lleves. Clic en el suelo para ver el sitio y otra vez para armarlo.\n\nSu nombre sale en las pantallas.\n\nAgáchate y úsalo para desarmar.",
            "The blueprint builds a 29 × 9 stage with the pieces you carry. Click the ground to see the site and again to build it.\n\nName it in an anvil and the screens show it.\n\nSneak and use it on the stage to take it down."),
           [f"{MC}:plano_tarima", f"{MC}:tarima", f"{MC}:cercha", f"{MC}:pantalla_led", f"{MC}:pendon", f"{MC}:cabeza_movil", f"{MC}:consola_dj"]),
+    ]),
+    dict(id="juegos", order=85, icon=f"{JC}:tejo", title=("Juegos", "Games"), requires=[JC], entries=[
+        e("tejo", ("Tejo", "Tejo"),
+          ("Pon la cancha y aléjate 8 bloques o más. Sostén clic derecho con el tejo: más tiempo, más fuerza.\n\nCada jugador lanza una vez por mano. Los tejos vuelven solos. Gana quien llegue primero a 27.",
+           "Place the board and stand at least 8 blocks away. Hold right-click with the tejo: longer means harder.\n\nEach player throws once per round, and the tejos come back on their own. First to 27 wins."),
+          [f"{JC}:cancha_tejo", f"{JC}:tejo"]),
+        e("tejo_points", ("Puntos del tejo", "Tejo points"),
+          ("• 1: mano, el más cercano\n• 3: mecha\n• 6: embocinada, dentro del aro\n• 9: moñona, aro y mecha\n\nLas mechas se ponen con clic derecho en la cancha, hasta 4. Cada una revienta una sola vez.",
+           "• 1: closest to the ring\n• 3: mecha\n• 6: inside the ring\n• 9: moñona, ring and mecha\n\nRight-click the board with mechas to place them, up to 4. Each one bursts only once."),
+          [f"{JC}:mecha"]),
+        e("rana", ("Rana", "Rana"),
+          ("Lanza argollas desde 3 bloques o más. Cada turno son 6 argollas, y con una basta porque vuelve a tu mano.\n\nLa boca de la rana vale 100; los huecos, de 10 a 50. Gana quien llegue a 500.",
+           "Toss rings from at least 3 blocks away. Each turn is 6 rings, and one is enough because it returns to your hand.\n\nThe frog's mouth is worth 100; the holes, 10 to 50. First to 500 wins."),
+          [f"{JC}:juego_rana", f"{JC}:argolla"]),
+        e("trompo", ("Trompo", "Spinning top"),
+          ("Sostén clic derecho y suéltalo cerca de tus pies: con más fuerza baila más tiempo.\n\nLos trompos cercanos se buscan y chocan. Gana el último en caer.\n\nCon clic derecho recoges el tuyo.",
+           "Hold right-click and let it go near your feet: a stronger throw spins longer.\n\nNearby tops seek each other and clash. The last one spinning wins.\n\nRight-click yours to pick it up."),
+          [f"{JC}:trompo_{c}" for c in ("rojo", "azul", "amarillo", "verde")]),
+        e("cometa", ("Cometa", "Kite"),
+          ("Clic derecho a cielo abierto para elevarla. Agachado recoges la pita; con otro clic vuelve a tu mano.\n\nBaja si llueve, si se enreda o si cambias de ítem. Nunca se pierde.",
+           "Right-click under open sky to launch it. Sneak to reel in the string; click again and it returns to your hand.\n\nIt comes down if it rains, gets tangled or you switch items. It is never lost."),
+          [f"{JC}:cometa"]),
+        e("friends", ("Con quién jugar", "Who to play with"),
+          ("Clic en el tablero con la mano vacía para entrar o salir. Caben 6. Agachado, empieza de cero.\n\nCon una esmeralda retas a un aldeano cercano: si le ganas, te da 2.\n\nHay canchas en el pueblo boyacense, y mesas de rana en el café y el parador.",
+           "Click the board with an empty hand to join or leave. Up to 6 can play. Sneak and click to start over.\n\nUse an emerald to challenge a nearby villager: win and get 2.\n\nLook for courts in highland towns, and rana tables in coffee shops and roadside inns."),
+          ["minecraft:gold_ingot"]),
     ]),
     dict(id="casa", order=90, icon="minecraft:oak_door", title=("Tu casa", "Your home"), requires=[], entries=[
         e("walls", ("Paredes y techos", "Walls and roofs"),
