@@ -78,6 +78,7 @@
       "title": "guia.guiacriolla.casa.hammock",
       "text": "guia.guiacriolla.casa.hammock.text",
       "icons": [
+        "homestead:cama_colonial",
         "homestead:hamaca"
       ],
       "requires": [

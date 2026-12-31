@@ -162,8 +162,8 @@
   "guia.guiacriolla.casa.furniture.text": "Right-click with an empty hand to sit. Tables placed together join into one, and so do sofas.\n\nThe wood you use decides which one you get, and the sofa takes the color of the wool.",
   "guia.guiacriolla.casa.storage": "Storage",
   "guia.guiacriolla.casa.storage.text": "• Drawer: a small cabinet.\n• Wardrobe: 54 slots. Made from two drawers.\n• Fridge: 27 slots.\n\nThe television and the lamp turn on with a right-click and give light.",
-  "guia.guiacriolla.casa.hammock": "Hammock",
-  "guia.guiacriolla.casa.hammock.text": "Sleep in it until dawn without changing your respawn point: perfect for traveling.\n\nIn multiplayer, the night only passes if everyone rests in hammocks.",
+  "guia.guiacriolla.casa.hammock": "Bed and hammock",
+  "guia.guiacriolla.casa.hammock.text": "• Colonial bed: works like any bed and sets your respawn point.\n• Hammock: sleep until dawn without changing it, perfect for traveling.\n\nIn multiplayer, the hammock only skips the night if everyone rests in hammocks.",
   "guia.guiacriolla.herramientas": "Hammers",
   "guia.guiacriolla.herramientas.tools": "Hammers and excavators",
   "guia.guiacriolla.herramientas.tools.text": "They break 3 × 3 blocks in one hit. The hammer is for stone; the excavator, for dirt and sand.\n\n• Sneak while breaking: a single block.\n• Sneak + right-click: switch between flat (3 × 3), wide (5 × 5) and deep (3 × 3 × 3)."

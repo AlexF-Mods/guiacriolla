@@ -162,8 +162,8 @@
   "guia.guiacriolla.casa.furniture.text": "Clic derecho con la mano vacía para sentarte. Las mesas juntas se unen en una sola, y los sofás también.\n\nLa madera que uses decide cuál sale, y el sofá toma el color de la lana.",
   "guia.guiacriolla.casa.storage": "Guardar cosas",
   "guia.guiacriolla.casa.storage.text": "• Cómoda: un mueble con cajones.\n• Armario: 54 espacios. Se hace con dos cómodas.\n• Nevera: 27 espacios.\n\nEl televisor y la lámpara se encienden con clic derecho y dan luz.",
-  "guia.guiacriolla.casa.hammock": "Hamaca",
-  "guia.guiacriolla.casa.hammock.text": "Duermes en ella hasta el amanecer sin cambiar tu punto de reaparición: perfecta para viajar.\n\nEn multijugador, solo pasa la noche si todos descansan en hamacas.",
+  "guia.guiacriolla.casa.hammock": "Cama y hamaca",
+  "guia.guiacriolla.casa.hammock.text": "• Cama colonial: guarda tu punto de reaparición, como cualquier cama.\n• Hamaca: duermes sin cambiarlo, ideal para viajar.\n\nEn multijugador, la hamaca solo pasa la noche si todos usan hamaca.",
   "guia.guiacriolla.herramientas": "Martillos",
   "guia.guiacriolla.herramientas.tools": "Martillos y excavadores",
   "guia.guiacriolla.herramientas.tools.text": "Rompen 3 × 3 bloques de un golpe. El martillo, piedra; el excavador, tierra y arena.\n\n• Agacharse al romper: un solo bloque.\n• Agacharse + clic derecho: cambia entre plano (3 × 3), ancho (5 × 5) y profundo (3 × 3 × 3)."
