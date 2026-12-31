@@ -4,7 +4,7 @@
 
 ### Añadido
 - La guía: un libro con índice y once capítulos sobre los mods del pack. Solo muestra los mods instalados.
-- Páginas del pueblo cafetero, del costero y del pueblo del desierto en el capítulo de pueblos.
+- Páginas del pueblo cafetero, del costero, del pueblo del desierto, del boyacense y de la ranchería en el capítulo de pueblos.
 - Página de los discos de joropo, bambuco y currulao en el capítulo de música.
 - La cama colonial, junto a la hamaca en el capítulo de la casa.
 - Dibujos en vivo de los mitos, animales, comerciantes y vehículos.

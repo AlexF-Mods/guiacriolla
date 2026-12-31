@@ -35,6 +35,13 @@
       ]
     },
     {
+      "title": "guia.guiacriolla.pueblos.highland_town",
+      "text": "guia.guiacriolla.pueblos.highland_town.text",
+      "icons": [
+        "minecraft:potato"
+      ]
+    },
+    {
       "title": "guia.guiacriolla.pueblos.road",
       "text": "guia.guiacriolla.pueblos.road.text",
       "icons": [
