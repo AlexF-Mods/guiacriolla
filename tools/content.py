@@ -2,9 +2,9 @@
 
 En el texto, un salto de línea es un párrafo nuevo y \\f pasa de página. Las cifras son las de la configuración por defecto de cada mod.
 """
-CC, FC, GA, GG, HS, MF, MC, PC, PP, AT, JC = ("comerciocriollo", "faunacriolla", "garage", "gastronomia", "homestead",
+CC, FC, GA, GG, HS, MF, MC, PC, PP, AT, JC, MT = ("comerciocriollo", "faunacriolla", "garage", "gastronomia", "homestead",
                                           "mitosyfauna", "musicacriolla", "pueblocriollo", "puebloyparamo", "areatools",
-                                          "juegoscriollos")
+                                          "juegoscriollos", "metro")
 
 
 def e(key, title, text, icons=(), entity=None, requires=(), zoom=None):
@@ -161,6 +161,48 @@ CHAPTERS = [
           ("Pon archivos .ogg en la carpeta config/garage/radio del juego y cambia de canción con R. Mantén R para apagarla.\n\nCada jugador oye los archivos de su propia carpeta.",
            "Put .ogg files in the game's config/garage/radio folder and change songs with R. Hold R to turn it off.\n\nEach player hears the files in their own folder."),
           ["minecraft:music_disc_cat"]),
+    ]),
+    dict(id="metro", order=45, icon=f"{MT}:metro_cab", title=("Metro y cable", "Metro and cable"), requires=[MT], entries=[
+        e("ride", ("Viajar en metro", "Riding the metro"),
+          ("1. Paga con clic derecho en el validador: 4 pesos en la ciudad.\n2. Entra cuando abran las puertas. Son 6 segundos.\n3. Siéntate con clic derecho.\n\nSin pagar te quedas en el andén. Sin Comercio Criollo es gratis.",
+           "1. Right-click the validator to pay: 4 pesos in the city.\n2. Walk in when the doors open. You have 6 seconds.\n3. Right-click a seat to sit.\n\nIf you don't pay, you stay on the platform. Without Comercio Criollo it is free."),
+          [f"{MT}:fare_validator"]),
+        e("lines", ("Líneas de la ciudad", "City lines"),
+          ("• A: 10 estaciones\n• B: 5 estaciones\n• T: tranvía, 5\n\nEn San Antonio tienes 2 minutos para cambiar sin pagar otra vez.",
+           "• A: 10 stations\n• B: 5 stations\n• T: tram, 5\n\nAt San Antonio you have 2 minutes to change without paying again."),
+          [f"{MT}:tram_cab"], f"{MT}:tram_cab", zoom=0.55),
+        e("track", ("Tu propia línea", "Your own line"),
+          ("1. Tiende la vía.\n2. Pon 2 estaciones o más en vía recta.\n3. Deja una vía más tras cada terminal.\n\nEn vía abierta, un tren va y vuelve. En un circuito cerrado caben varios.",
+           "1. Lay the track.\n2. Add 2 or more stations on straight track.\n3. Leave one more track past each terminal.\n\nOn open track, one train goes back and forth. A closed circuit fits several."),
+          [f"{MT}:metro_track", f"{MT}:metro_track_curve_90_right", f"{MT}:metro_track_ramp_start", f"{MT}:metro_track_ramp", f"{MT}:metro_track_ramp_end", f"{MT}:metro_station"]),
+        e("fares", ("Pasaje y nombres", "Fares and names"),
+          ("Cobra hasta 64 pesos; tú viajas gratis. Pon un validador a menos de 26 bloques de una estación.\n\nNombra una estación con una etiqueta.\n\nSi alguien rompe el controlador, caen los trenes y los pesos.",
+           "Charge up to 64 pesos; you ride free. Place a validator within 26 blocks of a station.\n\nName a station with a name tag.\n\nIf anyone breaks the controller, the trains and pesos drop."),
+          [f"{MT}:fare_validator", "minecraft:name_tag"]),
+        e("controller", ("Controlador de línea", "Line controller"),
+          ("Ponlo a menos de 18 bloques de la vía. Dale clic derecho con cada cabina y vagón para guardarlos: metro o tranvía, sin mezclar.\n\nCada tren usa 1 cabina y hasta 2 vagones.\fCon la mano vacía abres su pantalla. Elige nombre y pasaje, y pulsa «Poner en servicio». Si algo falta, ahí lo dice.\n\nAhí también recoges los pesos.\n\nSi cambias la vía o las estaciones, para la línea y ponla en servicio otra vez.",
+           "Place it within 18 blocks of the track. Right-click it with each cab and coach to store them: metro or tram, not both.\n\nEach train uses 1 cab and up to 2 coaches.\fRight-click with an empty hand to open its screen. Choose a name and fare, then press “Start service”. If something is missing, it tells you there.\n\nYou also collect the pesos there.\n\nIf you change the track or stations, stop the line and start it again."),
+          [f"{MT}:line_controller", f"{MT}:metro_cab", f"{MT}:metro_train", f"{MT}:tram_cab", f"{MT}:tram_coach"]),
+        e("drive", ("Manejar un tren", "Driving a train"),
+          ("Pon la cabina sobre la vía y súbete con clic derecho.\n\n• W: acelerar\n• S: frenar y retroceder\n• Espacio: emergencia\n• G: puertas, detenido\n• K: puerta de cabina\n• H: bocina\n• Mayús: levantarse",
+           "Place the cab on the track and right-click to take the driver's seat.\n\n• W: accelerate\n• S: brake and reverse\n• Space: emergency\n• G: doors, stopped\n• K: cab door\n• H: horn\n• Shift: stand up"),
+          [f"{MT}:metro_cab"]),
+        e("couple", ("Enganchar vagones", "Coupling coaches"),
+          ("• Ponlos justo detrás del tren. Hasta 6 coches.\n• Para soltar, detenido: agacharse + clic derecho en la unión, mano vacía.",
+           "• Place them right behind the train. Up to 6 cars.\n• To uncouple when stopped: sneak + right-click the joint, empty hand."),
+          [f"{MT}:metro_train"], f"{MT}:metro_cab", zoom=0.6),
+        e("cable", ("El metrocable", "The metrocable"),
+          ("Pon estación de inicio, torres y estación final, a 48 bloques o menos.\n\nCon el cable, haz clic derecho en cada una, en orden. La cabina sale sola.\n\nAgacharse + clic derecho: cancelar.",
+           "Place the start station, any towers and the end station, at most 48 blocks apart.\n\nWith the cable, right-click each one in order. The cabin appears by itself.\n\nSneak + right-click: cancel."),
+          [f"{MT}:metrocable_station_start", f"{MT}:metrocable_tower", f"{MT}:metrocable_station_end", f"{MT}:metrocable_cable"]),
+        e("cabin", ("Su cabina", "Its cabin"),
+          ("Espera 8 segundos en cada estación. Clic derecho en la estación: sale ya.\n\nCaben 2: usa otra cabina en una estación.",
+           "It waits 8 seconds at each station. Right-click the station to leave now.\n\nFits 2: use another cabin on a station."),
+          [f"{MT}:metrocable_cabin"], f"{MT}:metrocable_cabin"),
+        e("city", ("Construir la red de la ciudad", "Building the city network"),
+          ("Solo para operadores. Haz antes una copia del mundo: la obra corta el terreno.\n\nEn un sitio plano de unos 1450 × 1130 bloques, escribe /metro build donde quieras San Antonio. Si hay construcciones, avisa y no cambia nada.\f• /metro status: avance y trenes\n• /metro stations: coordenadas\n• /metro tp a poblado: ir a un andén\n• /metro service off: apagar los trenes\n• /metro remove: quitar la red",
+           "For operators only. Back up the world first: the work cuts into the terrain.\n\nOn flat land of about 1450 × 1130 blocks, type /metro build where you want San Antonio. If buildings are in the way, it tells you and changes nothing.\f• /metro status: progress and trains\n• /metro stations: coordinates\n• /metro tp a poblado: go to a platform\n• /metro service off: stop the trains\n• /metro remove: remove the network"),
+          ["minecraft:filled_map"]),
     ]),
     dict(id="mitos", order=50, icon=f"{MF}:soul_candle", title=("Mitos y leyendas", "Myths and legends"), requires=[MF], entries=[
         e("haunting", ("El acecho", "The haunting"),
@@ -380,7 +422,7 @@ CHAPTERS = [
 
 UI = {
     "item.guiacriolla.guia": ("Guía Criolla", "Guía Criolla"),
-    "guia.guiacriolla.intro": ("Todo lo que hay por descubrir en esta tierra, y cómo salir vivo.",
+    "guia.guiacriolla.intro": ("Todo lo que hay por descubrir aquí, y cómo salir vivo.",
                                "All there is to discover in this land, and how to get out alive."),
     "guia.guiacriolla.index": ("Índice", "Contents"),
 }
@@ -391,7 +433,7 @@ REGIONAL = {
     "es_mx": {"Parquea": "Estaciona", "el baúl": "la cajuela", "baúl": "cajuela", "Baúl": "Cajuela", "guacal": "huacal", "tiquete": "boleto",
               "parlante": "altavoz", "Mayús": "Shift"},
     "es_es": {"Parquea": "Aparca", "baúl": "maletero", "Baúl": "Maletero", "• Tanque": "• Depósito", "• Llantas": "• Neumáticos", "tiquete": "billete", "parlante": "altavoz", "papa": "patata",
-              "Se maneja": "Se conduce", "se maneja": "se conduce", "balde": "cubo", "prenden": "encienden",
+              "Se maneja": "Se conduce", "Manejar un": "Conducir un", "se maneja": "se conduce", "balde": "cubo", "prenden": "encienden",
               "prende": "enciende", "prender": "encender"},
     "es_ar": {"• Llantas": "• Cubiertas", "tienes": "tenés", "Tienes": "Tenés", "Pasa las": "Pasá las", "Señala": "Señalá", "pierdes": "perdés",
               "haz": "hacé", "Haz": "Hacé", "Búscalas": "Buscalas", "Busca un": "Buscá un", "cumple": "cumplí", "Gasta los": "Gastá los",
@@ -404,5 +446,11 @@ REGIONAL = {
               "reparas": "reparás", "fabricas": "fabricás", "sacas": "sacás", "haces un": "hacés un", "Siembra en": "Sembrá en",
               "Ponla": "Ponela", "Echa los": "Echá los", "espera.": "esperá.", "Pega bafles": "Pegá bafles", "mantenlo": "mantenelo",
               "mira arriba": "mirá arriba", "Ponle": "Ponele", "Agáchate": "Agachate", "úsalo": "usalo", "Úsale": "Usale", "Cubre la": "Cubrí la",
-              "Duermes": "Dormís", "calabaza": "zapallo", "No los rompas": "No los rompas"},
+              "Duermes": "Dormís", "calabaza": "zapallo",
+              "Paga con": "Pagá con", "Entra cuando": "Entrá cuando", "Siéntate con": "Sentate con", "te quedas en": "te quedás en",
+              "Tiende la": "Tendé la", "Pon 2": "Poné 2", "Deja una": "Dejá una", "Cobra hasta": "Cobrá hasta", "tú viajas": "vos viajás",
+              "Pon un": "Poné un", "Pon estación": "Poné estación", "Nombra una": "Nombrá una", "abres su": "abrís su", "Elige nombre": "Elegí nombre",
+              "y pulsa": "y tocá", "recoges los": "recogés los", "Si cambias la": "Si cambiás la",
+              "para la línea y ponla": "pará la línea y ponela", "Pon la": "Poné la", "Ponlos": "Ponelos", "usa otra": "usá otra",
+              "escribe": "escribí", "aléjate": "alejate", "Sostén clic": "Sostené clic", "No los rompas": "No los rompas"},
 }

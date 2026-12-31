@@ -1,0 +1,98 @@
+{
+  "order": 45,
+  "icon": "metro:metro_cab",
+  "title": "guia.guiacriolla.metro",
+  "requires": [
+    "metro"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.metro.ride",
+      "text": "guia.guiacriolla.metro.ride.text",
+      "icons": [
+        "metro:fare_validator"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.metro.lines",
+      "text": "guia.guiacriolla.metro.lines.text",
+      "icons": [
+        "metro:tram_cab"
+      ],
+      "entity": "metro:tram_cab",
+      "zoom": 0.55
+    },
+    {
+      "title": "guia.guiacriolla.metro.track",
+      "text": "guia.guiacriolla.metro.track.text",
+      "icons": [
+        "metro:metro_track",
+        "metro:metro_track_curve_90_right",
+        "metro:metro_track_ramp_start",
+        "metro:metro_track_ramp",
+        "metro:metro_track_ramp_end",
+        "metro:metro_station"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.metro.fares",
+      "text": "guia.guiacriolla.metro.fares.text",
+      "icons": [
+        "metro:fare_validator",
+        "minecraft:name_tag"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.metro.controller",
+      "text": "guia.guiacriolla.metro.controller.text",
+      "icons": [
+        "metro:line_controller",
+        "metro:metro_cab",
+        "metro:metro_train",
+        "metro:tram_cab",
+        "metro:tram_coach"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.metro.drive",
+      "text": "guia.guiacriolla.metro.drive.text",
+      "icons": [
+        "metro:metro_cab"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.metro.couple",
+      "text": "guia.guiacriolla.metro.couple.text",
+      "icons": [
+        "metro:metro_train"
+      ],
+      "entity": "metro:metro_cab",
+      "zoom": 0.6
+    },
+    {
+      "title": "guia.guiacriolla.metro.cable",
+      "text": "guia.guiacriolla.metro.cable.text",
+      "icons": [
+        "metro:metrocable_station_start",
+        "metro:metrocable_tower",
+        "metro:metrocable_station_end",
+        "metro:metrocable_cable"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.metro.cabin",
+      "text": "guia.guiacriolla.metro.cabin.text",
+      "icons": [
+        "metro:metrocable_cabin"
+      ],
+      "entity": "metro:metrocable_cabin"
+    },
+    {
+      "title": "guia.guiacriolla.metro.city",
+      "text": "guia.guiacriolla.metro.city.text",
+      "icons": [
+        "minecraft:filled_map"
+      ]
+    }
+  ]
+}

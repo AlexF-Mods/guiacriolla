@@ -3,10 +3,11 @@
 ## [1.0.0] - Sin publicar
 
 ### Añadido
-- La guía: un libro con índice y doce capítulos sobre los mods del pack. Solo muestra los mods instalados.
+- La guía: un libro con índice y trece capítulos sobre los mods del pack. Solo muestra los mods instalados.
 - Páginas del pueblo cafetero, del costero, del pueblo del desierto, del boyacense y de la ranchería en el capítulo de pueblos.
 - Página de los discos de joropo, bambuco y currulao en el capítulo de música.
 - Capítulo de juegos: tejo, rana, trompo, cometa y con quién jugar.
+- Capítulo del metro: viajar, una línea propia con el Controlador de Línea, manejar un tren, el metrocable y la red de la ciudad.
 - La cama colonial, junto a la hamaca en el capítulo de la casa.
 - Dibujos en vivo de los mitos, animales, comerciantes y vehículos.
 - Cada jugador recibe una guía la primera vez que entra. También se fabrica con un libro y tinte amarillo.
