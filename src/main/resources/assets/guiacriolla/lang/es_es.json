@@ -145,6 +145,8 @@
   "guia.guiacriolla.musica.speakers.text": "Pega bafles y luces al picó, en cualquier forma, y se encienden con él.\n\n• Bafle de bajos: 4 bloques más de alcance.\n• Bafle de medios: 3 bloques más.\n• Cuatro bafles de bajos en cuadrado se vuelven uno gigante.",
   "guia.guiacriolla.musica.discs": "Discos",
   "guia.guiacriolla.musica.discs.text": "Se hacen con 4 pedernales alrededor de:\n\n• Cumbia: oro\n• Vallenato: redstone\n• Porro: cobre\n• Champeta: piedra luminosa\n• Mapalé: cuero\n• Salsa: polvo de blaze\n• Rap: amatista",
+  "guia.guiacriolla.musica.region_discs": "Más regiones",
+  "guia.guiacriolla.musica.region_discs.text": "También se hacen con 4 pedernales, alrededor de:\n\n• Joropo, del llano: cuerda\n• Bambuco, de los Andes: bambú\n• Currulao, del Pacífico: alga\n\nLa artesana los vende.",
   "guia.guiacriolla.musica.instruments": "Instrumentos",
   "guia.guiacriolla.musica.instruments.text": "Clic derecho abre un teclado: toca con las teclas. Aprender te enseña una melodía.\n\nToca con alguien que tenga otro instrumento: los aldeanos bailan y todos reciben Suerte.\n\nEstán afinados con los discos.",
   "guia.guiacriolla.musica.stage": "La tarima completa",

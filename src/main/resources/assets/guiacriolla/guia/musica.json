@@ -36,6 +36,15 @@
       ]
     },
     {
+      "title": "guia.guiacriolla.musica.region_discs",
+      "text": "guia.guiacriolla.musica.region_discs.text",
+      "icons": [
+        "musicacriolla:disco_joropo",
+        "musicacriolla:disco_bambuco",
+        "musicacriolla:disco_currulao"
+      ]
+    },
+    {
       "title": "guia.guiacriolla.musica.instruments",
       "text": "guia.guiacriolla.musica.instruments.text",
       "icons": [
