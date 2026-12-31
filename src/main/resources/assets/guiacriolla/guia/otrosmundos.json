@@ -1,0 +1,123 @@
+{
+  "order": 55,
+  "icon": "otrosmundos:sello_infernal",
+  "title": "guia.guiacriolla.otrosmundos",
+  "requires": [
+    "otrosmundos"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.otrosmundos.fight",
+      "text": "guia.guiacriolla.otrosmundos.fight.text",
+      "icons": [
+        "minecraft:shield"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.wendigo",
+      "text": "guia.guiacriolla.otrosmundos.wendigo.text",
+      "icons": [
+        "otrosmundos:corazon_helado"
+      ],
+      "entity": "otrosmundos:wendigo",
+      "zoom": 0.95
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.toro_colquida",
+      "text": "guia.guiacriolla.otrosmundos.toro_colquida.text",
+      "icons": [
+        "otrosmundos:cuerno_bronce"
+      ],
+      "entity": "otrosmundos:toro_colquida",
+      "zoom": 0.9
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.gargola_obsidiana",
+      "text": "guia.guiacriolla.otrosmundos.gargola_obsidiana.text",
+      "icons": [
+        "otrosmundos:corazon_obsidiana"
+      ],
+      "entity": "otrosmundos:gargola_obsidiana",
+      "zoom": 0.7
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.minotauro",
+      "text": "guia.guiacriolla.otrosmundos.minotauro.text",
+      "icons": [
+        "otrosmundos:labrys"
+      ],
+      "entity": "otrosmundos:minotauro",
+      "zoom": 0.95
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.kraken",
+      "text": "guia.guiacriolla.otrosmundos.kraken.text",
+      "icons": [
+        "otrosmundos:corazon_kraken"
+      ],
+      "entity": "otrosmundos:kraken",
+      "zoom": 0.5
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.asmodeo",
+      "text": "guia.guiacriolla.otrosmundos.asmodeo.text",
+      "icons": [
+        "otrosmundos:sello_infernal",
+        "otrosmundos:latigo_asmodeo"
+      ],
+      "entity": "otrosmundos:asmodeo",
+      "zoom": 0.95
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.estrige",
+      "text": "guia.guiacriolla.otrosmundos.estrige.text",
+      "icons": [
+        "otrosmundos:ojo_lunar",
+        "otrosmundos:pluma_estrige"
+      ],
+      "entity": "otrosmundos:estrige",
+      "zoom": 0.7
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.relics",
+      "text": "guia.guiacriolla.otrosmundos.relics.text",
+      "icons": [
+        "otrosmundos:latigo_asmodeo",
+        "otrosmundos:latigo_asmodeo",
+        "otrosmundos:pluma_estrige",
+        "otrosmundos:labrys",
+        "otrosmundos:corazon_kraken",
+        "otrosmundos:corazon_helado"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.places",
+      "text": "guia.guiacriolla.otrosmundos.places.text",
+      "icons": [
+        "otrosmundos:altar_infernal"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.nether",
+      "text": "guia.guiacriolla.otrosmundos.nether.text",
+      "icons": [
+        "otrosmundos:nectar_carmesi",
+        "otrosmundos:nectar_carmesi",
+        "otrosmundos:escama_basalto",
+        "otrosmundos:pluma_ceniza",
+        "otrosmundos:aguijon_cuarzo"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.end",
+      "text": "guia.guiacriolla.otrosmundos.end.text",
+      "icons": [
+        "minecraft:chorus_fruit",
+        "minecraft:chorus_fruit",
+        "otrosmundos:polvo_estelar",
+        "otrosmundos:concha_vacio",
+        "otrosmundos:cola_gecko"
+      ]
+    }
+  ]
+}

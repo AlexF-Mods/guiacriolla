@@ -1,10 +1,10 @@
 # Guía Criolla (`guiacriolla`)
 
-Fabric, Minecraft 26.3, Java 25. Un libro que explica dentro del juego los mods de Colombia: qué hay, dónde sale y para qué sirve.
+Fabric, Minecraft 26.3, Java 25. Un libro que explica dentro del juego los mods del pack: qué hay, dónde sale y para qué sirve.
 
 ## Qué trae
 
-- **La guía.** Clic derecho para abrirla. Tiene un índice y catorce capítulos, con los ítems de cada tema y los mitos, animales, comerciantes, vehículos y trenes dibujados en vivo.
+- **La guía.** Clic derecho para abrirla. Tiene un índice y dieciséis capítulos, con los ítems de cada tema y los mitos, animales, comerciantes, vehículos y trenes dibujados en vivo.
 - **Solo lo que tienes.** Un capítulo aparece si su mod está instalado; los demás no se ven.
 - **Recetas a la vista.** Los mods del pack no desbloquean sus recetas por su cuenta, así que el libro de recetas del juego no las mostraba. Este mod las añade todas al entrar.
 - **Cinco idiomas:** inglés y español de Colombia, México, España y Argentina.
@@ -20,7 +20,9 @@ Cada jugador recibe una guía la primera vez que entra, y solo esa vez. Si la pi
 | Vehículos | `garage` |
 | Metro y cable | `metro` |
 | Mitos y leyendas | `mitosyfauna` |
+| Jefes y otros mundos | `otrosmundos` |
 | Animales | `faunacriolla` |
+| Animales del mundo | `faunamundial` |
 | Cultivos y comida | `gastronomia` |
 | Música y picó | `musicacriolla` |
 | Juegos | `juegoscriollos` |

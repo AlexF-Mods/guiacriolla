@@ -3,7 +3,9 @@
 ## [1.0.0] - Sin publicar
 
 ### Añadido
-- La guía: un libro con índice y catorce capítulos sobre los mods del pack. Solo muestra los mods instalados.
+- Capítulo de jefes y otros mundos, con el kraken, los altares, las reliquias y los animales del Nether y del End, y capítulo de animales del mundo.
+- Páginas del cajero automático, el taxi, el autobús, la bicicleta, las ciudades naturales y los retos ordenados por dificultad.
+- La guía: un libro con índice y dieciséis capítulos sobre los mods del pack. Solo muestra los mods instalados.
 - Páginas del pueblo cafetero, del costero, del pueblo del desierto, del boyacense y de la ranchería en el capítulo de pueblos.
 - Página de los discos de joropo, bambuco y currulao en el capítulo de música.
 - Capítulo de juegos: tejo, rana, trompo, cometa y con quién jugar.

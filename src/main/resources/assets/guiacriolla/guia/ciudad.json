@@ -52,7 +52,8 @@
         "ciudadcriolla:plano_escuela",
         "ciudadcriolla:plano_hospital",
         "ciudadcriolla:plano_parque_ciudad",
-        "ciudadcriolla:plano_aparcamiento"
+        "ciudadcriolla:plano_aparcamiento",
+        "ciudadcriolla:plano_gasolinera"
       ]
     },
     {
@@ -124,6 +125,13 @@
       ],
       "requires": [
         "puebloyparamo"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ciudad.natural",
+      "text": "guia.guiacriolla.ciudad.natural.text",
+      "icons": [
+        "minecraft:bell"
       ]
     }
   ]

@@ -32,6 +32,17 @@
       ]
     },
     {
+      "title": "guia.guiacriolla.inicio.challenges",
+      "text": "guia.guiacriolla.inicio.challenges.text",
+      "icons": [
+        "minecraft:iron_sword"
+      ],
+      "requires": [
+        "mitosyfauna",
+        "otrosmundos"
+      ]
+    },
+    {
       "title": "guia.guiacriolla.inicio.goals",
       "text": "guia.guiacriolla.inicio.goals.text",
       "icons": [

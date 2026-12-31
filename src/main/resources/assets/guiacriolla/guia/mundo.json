@@ -1,0 +1,117 @@
+{
+  "order": 65,
+  "icon": "faunamundial:cuerno_alce",
+  "title": "guia.guiacriolla.mundo",
+  "requires": [
+    "faunamundial"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.mundo.elefante",
+      "text": "guia.guiacriolla.mundo.elefante.text",
+      "icons": [
+        "minecraft:apple",
+        "minecraft:melon_slice"
+      ],
+      "entity": "faunamundial:elefante",
+      "zoom": 0.85
+    },
+    {
+      "title": "guia.guiacriolla.mundo.canguro",
+      "text": "guia.guiacriolla.mundo.canguro.text",
+      "icons": [
+        "minecraft:leather"
+      ],
+      "entity": "faunamundial:canguro",
+      "zoom": 0.8
+    },
+    {
+      "title": "guia.guiacriolla.mundo.alce",
+      "text": "guia.guiacriolla.mundo.alce.text",
+      "icons": [
+        "minecraft:apple",
+        "faunamundial:cuerno_alce"
+      ],
+      "entity": "faunamundial:alce",
+      "zoom": 0.85
+    },
+    {
+      "title": "guia.guiacriolla.mundo.leopardo_nieves",
+      "text": "guia.guiacriolla.mundo.leopardo_nieves.text",
+      "icons": [
+        "minecraft:rabbit"
+      ],
+      "entity": "faunamundial:leopardo_nieves",
+      "zoom": 0.8
+    },
+    {
+      "title": "guia.guiacriolla.mundo.foca",
+      "text": "guia.guiacriolla.mundo.foca.text",
+      "icons": [
+        "minecraft:cod"
+      ],
+      "entity": "faunamundial:foca"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.serpiente_cascabel",
+      "text": "guia.guiacriolla.mundo.serpiente_cascabel.text",
+      "icons": [
+        "faunamundial:cascabel"
+      ],
+      "entity": "faunamundial:serpiente_cascabel"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.ballena_jorobada",
+      "text": "guia.guiacriolla.mundo.ballena_jorobada.text",
+      "icons": [
+        "minecraft:cod"
+      ],
+      "entity": "faunamundial:ballena_jorobada",
+      "zoom": 0.58
+    },
+    {
+      "title": "guia.guiacriolla.mundo.tiburon_martillo",
+      "text": "guia.guiacriolla.mundo.tiburon_martillo.text",
+      "icons": [
+        "minecraft:cod",
+        "faunamundial:diente_tiburon"
+      ],
+      "entity": "faunamundial:tiburon_martillo",
+      "zoom": 0.7
+    },
+    {
+      "title": "guia.guiacriolla.mundo.pulpo_mimetico",
+      "text": "guia.guiacriolla.mundo.pulpo_mimetico.text",
+      "icons": [
+        "minecraft:cod"
+      ],
+      "entity": "faunamundial:pulpo_mimetico"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.cangrejo_violinista",
+      "text": "guia.guiacriolla.mundo.cangrejo_violinista.text",
+      "icons": [
+        "minecraft:kelp",
+        "faunamundial:carne_cangrejo_cocida"
+      ],
+      "entity": "faunamundial:cangrejo_violinista"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.ciempies_cueva",
+      "text": "guia.guiacriolla.mundo.ciempies_cueva.text",
+      "icons": [
+        "minecraft:milk_bucket"
+      ],
+      "entity": "faunamundial:ciempies_cueva",
+      "zoom": 0.8
+    },
+    {
+      "title": "guia.guiacriolla.mundo.escarabajo_luminoso",
+      "text": "guia.guiacriolla.mundo.escarabajo_luminoso.text",
+      "icons": [
+        "minecraft:glow_berries"
+      ],
+      "entity": "faunamundial:escarabajo_luminoso"
+    }
+  ]
+}

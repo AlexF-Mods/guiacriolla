@@ -97,6 +97,33 @@
       "zoom": 0.7
     },
     {
+      "title": "guia.guiacriolla.vehiculos.taxi",
+      "text": "guia.guiacriolla.vehiculos.taxi.text",
+      "icons": [
+        "garage:taxi"
+      ],
+      "entity": "garage:taxi",
+      "zoom": 0.85
+    },
+    {
+      "title": "guia.guiacriolla.vehiculos.buseta",
+      "text": "guia.guiacriolla.vehiculos.buseta.text",
+      "icons": [
+        "garage:buseta"
+      ],
+      "entity": "garage:buseta",
+      "zoom": 0.8
+    },
+    {
+      "title": "guia.guiacriolla.vehiculos.bicicleta",
+      "text": "guia.guiacriolla.vehiculos.bicicleta.text",
+      "icons": [
+        "garage:bicicleta"
+      ],
+      "entity": "garage:bicicleta",
+      "zoom": 0.9
+    },
+    {
       "title": "guia.guiacriolla.vehiculos.radio",
       "text": "guia.guiacriolla.vehiculos.radio.text",
       "icons": [

@@ -65,6 +65,13 @@
         "comerciocriollo:balsa_muisca"
       ],
       "entity": "comerciocriollo:artesana"
+    },
+    {
+      "title": "guia.guiacriolla.pesos.atm",
+      "text": "guia.guiacriolla.pesos.atm.text",
+      "icons": [
+        "comerciocriollo:cajero_automatico"
+      ]
     }
   ]
 }
