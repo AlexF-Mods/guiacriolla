@@ -1,0 +1,130 @@
+{
+  "order": 35,
+  "icon": "ciudadcriolla:farola",
+  "title": "guia.guiacriolla.ciudad",
+  "requires": [
+    "ciudadcriolla"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.ciudad.plans",
+      "text": "guia.guiacriolla.ciudad.plans.text",
+      "icons": [
+        "ciudadcriolla:plano_casa_moderna"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ciudad.craft",
+      "text": "guia.guiacriolla.ciudad.craft.text",
+      "icons": [
+        "ciudadcriolla:plano",
+        "minecraft:paper",
+        "minecraft:lapis_lazuli",
+        "ciudadcriolla:plano_calle"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ciudad.streets",
+      "text": "guia.guiacriolla.ciudad.streets.text",
+      "icons": [
+        "ciudadcriolla:plano_calle",
+        "ciudadcriolla:asfalto_linea",
+        "ciudadcriolla:paso_peatones",
+        "ciudadcriolla:acera",
+        "ciudadcriolla:semaforo"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ciudad.homes",
+      "text": "guia.guiacriolla.ciudad.homes.text",
+      "icons": [
+        "ciudadcriolla:plano_casa_moderna",
+        "ciudadcriolla:plano_apartamentos",
+        "ciudadcriolla:plano_tienda_piso",
+        "ciudadcriolla:plano_cafeteria",
+        "ciudadcriolla:plano_oficinas"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ciudad.services",
+      "text": "guia.guiacriolla.ciudad.services.text",
+      "icons": [
+        "ciudadcriolla:plano_escuela",
+        "ciudadcriolla:plano_hospital",
+        "ciudadcriolla:plano_parque_ciudad",
+        "ciudadcriolla:plano_aparcamiento"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ciudad.site",
+      "text": "guia.guiacriolla.ciudad.site.text",
+      "icons": [
+        "minecraft:grass_block"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ciudad.byhand",
+      "text": "guia.guiacriolla.ciudad.byhand.text",
+      "icons": [
+        "ciudadcriolla:asfalto_linea",
+        "ciudadcriolla:asfalto",
+        "ciudadcriolla:asfalto_flecha",
+        "ciudadcriolla:paso_peatones",
+        "ciudadcriolla:carril_bici",
+        "ciudadcriolla:bordillo"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ciudad.lights",
+      "text": "guia.guiacriolla.ciudad.lights.text",
+      "icons": [
+        "ciudadcriolla:farola",
+        "ciudadcriolla:farola_doble",
+        "ciudadcriolla:farol_plaza",
+        "ciudadcriolla:bolardo_luz",
+        "ciudadcriolla:foco_fachada"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ciudad.signs",
+      "text": "guia.guiacriolla.ciudad.signs.text",
+      "icons": [
+        "ciudadcriolla:semaforo",
+        "ciudadcriolla:poste",
+        "ciudadcriolla:senal_stop",
+        "ciudadcriolla:senal_aparcamiento",
+        "ciudadcriolla:senal_velocidad",
+        "ciudadcriolla:senal_bus",
+        "ciudadcriolla:cono"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ciudad.facades",
+      "text": "guia.guiacriolla.ciudad.facades.text",
+      "icons": [
+        "ciudadcriolla:estuco_blanco",
+        "ciudadcriolla:estuco_terracota",
+        "ciudadcriolla:hormigon_visto",
+        "ciudadcriolla:muro_cortina",
+        "ciudadcriolla:ventanal",
+        "ciudadcriolla:puerta_cristal",
+        "ciudadcriolla:azulejo_azul",
+        "ciudadcriolla:parque"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ciudad.oldtown",
+      "text": "guia.guiacriolla.ciudad.oldtown.text",
+      "icons": [
+        "puebloyparamo:tapia_pisada",
+        "puebloyparamo:bahareque_encalado",
+        "puebloyparamo:teja_barro",
+        "puebloyparamo:balcon_verde",
+        "puebloyparamo:farol_colonial"
+      ],
+      "requires": [
+        "puebloyparamo"
+      ]
+    }
+  ]
+}

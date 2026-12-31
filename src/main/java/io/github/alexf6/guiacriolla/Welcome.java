@@ -18,9 +18,9 @@ final class Welcome {
      * Mods del pack. Ninguno desbloquea sus recetas por su cuenta, y sin eso el libro de recetas del juego no las
      * muestra nunca.
      */
-    private static final Set<String> PACK = Set.of(GuiaCriollaMod.MOD_ID, "areatools", "comerciocriollo", "faunacriolla",
-            "garage", "gastronomia", "homestead", "juegoscriollos", "mitosyfauna", "musicacriolla", "pueblocriollo",
-            "puebloyparamo");
+    private static final Set<String> PACK = Set.of(GuiaCriollaMod.MOD_ID, "areatools", "ciudadcriolla", "comerciocriollo",
+            "faunacriolla", "garage", "gastronomia", "homestead", "juegoscriollos", "metro", "mitosyfauna",
+            "musicacriolla", "pueblocriollo", "puebloyparamo");
 
     /** Marca guardada con el jugador, también al morir: ya se le dio la guía. */
     private static final AttachmentType<Boolean> RECEIVED = AttachmentRegistry.create(GuiaCriollaMod.id("received"),

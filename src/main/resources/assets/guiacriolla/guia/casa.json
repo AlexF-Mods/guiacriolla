@@ -75,6 +75,55 @@
       ]
     },
     {
+      "title": "guia.guiacriolla.casa.living",
+      "text": "guia.guiacriolla.casa.living.text",
+      "icons": [
+        "homestead:televisor_plano",
+        "homestead:mueble_tv",
+        "homestead:estanteria",
+        "homestead:chimenea",
+        "homestead:lampara_pie",
+        "homestead:planta_interior",
+        "homestead:banco_parque"
+      ],
+      "requires": [
+        "homestead"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.casa.kitchen",
+      "text": "guia.guiacriolla.casa.kitchen.text",
+      "icons": [
+        "homestead:cocina",
+        "homestead:fregadero",
+        "homestead:encimera",
+        "homestead:armario_cocina",
+        "homestead:campana_extractora",
+        "homestead:taburete",
+        "homestead:nevera"
+      ],
+      "requires": [
+        "homestead"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.casa.bathroom",
+      "text": "guia.guiacriolla.casa.bathroom.text",
+      "icons": [
+        "homestead:banera",
+        "homestead:lavabo",
+        "homestead:ducha",
+        "homestead:mampara_ducha",
+        "homestead:inodoro",
+        "homestead:espejo",
+        "homestead:toallero",
+        "homestead:armario_bano"
+      ],
+      "requires": [
+        "homestead"
+      ]
+    },
+    {
       "title": "guia.guiacriolla.casa.hammock",
       "text": "guia.guiacriolla.casa.hammock.text",
       "icons": [
