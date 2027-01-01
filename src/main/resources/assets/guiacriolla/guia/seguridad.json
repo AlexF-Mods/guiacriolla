@@ -35,6 +35,38 @@
         "cerrojo:vidrios_rotos",
         "cerrojo:concertina"
       ]
+    },
+    {
+      "title": "guia.guiacriolla.seguridad.land",
+      "text": "guia.guiacriolla.seguridad.land.text",
+      "icons": [
+        "cerrojo:mojon",
+        "cerrojo:llave"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.seguridad.turret",
+      "text": "guia.guiacriolla.seguridad.turret.text",
+      "icons": [
+        "cerrojo:torreta",
+        "minecraft:arrow"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.seguridad.traps",
+      "text": "guia.guiacriolla.seguridad.traps.text",
+      "icons": [
+        "cerrojo:mina",
+        "cerrojo:mina",
+        "cerrojo:trampa_red"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.seguridad.friends",
+      "text": "guia.guiacriolla.seguridad.friends.text",
+      "icons": [
+        "cerrojo:llave"
+      ]
     }
   ]
 }

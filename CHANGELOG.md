@@ -3,6 +3,7 @@
 ## [1.0.0] - Sin publicar
 
 ### Añadido
+- Páginas de la ampliadora, las ampliaciones, el mojón, la torreta, la mina, la trampa de red y las llaves de confianza.
 - Capítulos de seres de cuento, orden y carga, fotos, el carriel y cuidar la casa, y páginas de los animales nuevos, con Tuki y los chigüiros que bailan.
 - Capítulo de jefes y otros mundos, con el kraken, los altares, las reliquias y los animales del Nether y del End, y capítulo de animales del mundo.
 - Páginas del cajero automático, el taxi, el autobús, la bicicleta, las ciudades naturales y los retos ordenados por dificultad.

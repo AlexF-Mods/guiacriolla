@@ -22,6 +22,21 @@
         "minecraft:cartography_table",
         "minecraft:map"
       ]
+    },
+    {
+      "title": "guia.guiacriolla.fotos.enlarger",
+      "text": "guia.guiacriolla.fotos.enlarger.text",
+      "icons": [
+        "fotocriolla:ampliadora",
+        "minecraft:paper"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.fotos.poster",
+      "text": "guia.guiacriolla.fotos.poster.text",
+      "icons": [
+        "fotocriolla:ampliacion"
+      ]
     }
   ]
 }
