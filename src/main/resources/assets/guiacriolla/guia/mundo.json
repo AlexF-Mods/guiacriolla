@@ -7,6 +7,15 @@
   ],
   "entries": [
     {
+      "title": "guia.guiacriolla.mundo.tuki",
+      "text": "guia.guiacriolla.mundo.tuki.text",
+      "icons": [
+        "faunamundial:bombin"
+      ],
+      "entity": "faunamundial:tuki",
+      "zoom": 0.85
+    },
+    {
       "title": "guia.guiacriolla.mundo.elefante",
       "text": "guia.guiacriolla.mundo.elefante.text",
       "icons": [
@@ -112,6 +121,167 @@
         "minecraft:glow_berries"
       ],
       "entity": "faunamundial:escarabajo_luminoso"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.jirafa",
+      "text": "guia.guiacriolla.mundo.jirafa.text",
+      "icons": [
+        "minecraft:oak_leaves"
+      ],
+      "entity": "faunamundial:jirafa",
+      "zoom": 1.0
+    },
+    {
+      "title": "guia.guiacriolla.mundo.hipopotamo",
+      "text": "guia.guiacriolla.mundo.hipopotamo.text",
+      "icons": [
+        "minecraft:melon_slice"
+      ],
+      "entity": "faunamundial:hipopotamo",
+      "zoom": 0.85
+    },
+    {
+      "title": "guia.guiacriolla.mundo.rinoceronte",
+      "text": "guia.guiacriolla.mundo.rinoceronte.text",
+      "icons": [
+        "minecraft:wheat"
+      ],
+      "entity": "faunamundial:rinoceronte",
+      "zoom": 0.9
+    },
+    {
+      "title": "guia.guiacriolla.mundo.pinguino",
+      "text": "guia.guiacriolla.mundo.pinguino.text",
+      "icons": [
+        "minecraft:cod"
+      ],
+      "entity": "faunamundial:pinguino"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.nutria",
+      "text": "guia.guiacriolla.mundo.nutria.text",
+      "icons": [
+        "minecraft:cod"
+      ],
+      "entity": "faunamundial:nutria"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.castor",
+      "text": "guia.guiacriolla.mundo.castor.text",
+      "icons": [
+        "minecraft:oak_log"
+      ],
+      "entity": "faunamundial:castor"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.ornitorrinco",
+      "text": "guia.guiacriolla.mundo.ornitorrinco.text",
+      "icons": [
+        "minecraft:cod"
+      ],
+      "entity": "faunamundial:ornitorrinco"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.pato",
+      "text": "guia.guiacriolla.mundo.pato.text",
+      "icons": [
+        "minecraft:wheat_seeds"
+      ],
+      "entity": "faunamundial:pato"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.ganso",
+      "text": "guia.guiacriolla.mundo.ganso.text",
+      "icons": [
+        "minecraft:bread"
+      ],
+      "entity": "faunamundial:ganso"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.flamenco",
+      "text": "guia.guiacriolla.mundo.flamenco.text",
+      "icons": [
+        "minecraft:kelp"
+      ],
+      "entity": "faunamundial:flamenco",
+      "zoom": 1.2
+    },
+    {
+      "title": "guia.guiacriolla.mundo.mapache",
+      "text": "guia.guiacriolla.mundo.mapache.text",
+      "icons": [
+        "minecraft:apple"
+      ],
+      "entity": "faunamundial:mapache"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.mofeta",
+      "text": "guia.guiacriolla.mundo.mofeta.text",
+      "icons": [
+        "minecraft:sweet_berries"
+      ],
+      "entity": "faunamundial:mofeta"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.erizo",
+      "text": "guia.guiacriolla.mundo.erizo.text",
+      "icons": [
+        "minecraft:sweet_berries"
+      ],
+      "entity": "faunamundial:erizo",
+      "zoom": 1.3
+    },
+    {
+      "title": "guia.guiacriolla.mundo.buho",
+      "text": "guia.guiacriolla.mundo.buho.text",
+      "icons": [
+        "minecraft:rabbit"
+      ],
+      "entity": "faunamundial:buho",
+      "zoom": 1.1
+    },
+    {
+      "title": "guia.guiacriolla.mundo.suricata",
+      "text": "guia.guiacriolla.mundo.suricata.text",
+      "icons": [
+        "minecraft:spider_eye"
+      ],
+      "entity": "faunamundial:suricata",
+      "zoom": 1.2
+    },
+    {
+      "title": "guia.guiacriolla.mundo.pavo_real",
+      "text": "guia.guiacriolla.mundo.pavo_real.text",
+      "icons": [
+        "faunamundial:pluma_pavo_real"
+      ],
+      "entity": "faunamundial:pavo_real",
+      "zoom": 0.8
+    },
+    {
+      "title": "guia.guiacriolla.mundo.lemur",
+      "text": "guia.guiacriolla.mundo.lemur.text",
+      "icons": [
+        "minecraft:apple"
+      ],
+      "entity": "faunamundial:lemur"
+    },
+    {
+      "title": "guia.guiacriolla.mundo.mariposa",
+      "text": "guia.guiacriolla.mundo.mariposa.text",
+      "icons": [
+        "minecraft:poppy"
+      ],
+      "entity": "faunamundial:mariposa",
+      "zoom": 1.5
+    },
+    {
+      "title": "guia.guiacriolla.mundo.medusa_luna",
+      "text": "guia.guiacriolla.mundo.medusa_luna.text",
+      "icons": [
+        "minecraft:kelp"
+      ],
+      "entity": "faunamundial:medusa_luna"
     }
   ]
 }

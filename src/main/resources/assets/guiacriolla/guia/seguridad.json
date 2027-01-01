@@ -1,0 +1,40 @@
+{
+  "order": 98,
+  "icon": "cerrojo:candado",
+  "title": "guia.guiacriolla.seguridad",
+  "requires": [
+    "cerrojo"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.seguridad.lock",
+      "text": "guia.guiacriolla.seguridad.lock.text",
+      "icons": [
+        "cerrojo:candado",
+        "cerrojo:llave"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.seguridad.keypad",
+      "text": "guia.guiacriolla.seguridad.keypad.text",
+      "icons": [
+        "cerrojo:teclado",
+        "cerrojo:teclado",
+        "cerrojo:sensor",
+        "cerrojo:alarma"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.seguridad.walls",
+      "text": "guia.guiacriolla.seguridad.walls.text",
+      "icons": [
+        "cerrojo:ladrillo_reforzado",
+        "cerrojo:ladrillo_reforzado",
+        "cerrojo:piedra_reforzada",
+        "cerrojo:vidrio_reforzado",
+        "cerrojo:vidrios_rotos",
+        "cerrojo:concertina"
+      ]
+    }
+  ]
+}

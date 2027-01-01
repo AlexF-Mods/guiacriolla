@@ -59,6 +59,15 @@
       "zoom": 0.5
     },
     {
+      "title": "guia.guiacriolla.otrosmundos.cerbero",
+      "text": "guia.guiacriolla.otrosmundos.cerbero.text",
+      "icons": [
+        "otrosmundos:collar_cerbero"
+      ],
+      "entity": "otrosmundos:cerbero",
+      "zoom": 0.9
+    },
+    {
       "title": "guia.guiacriolla.otrosmundos.asmodeo",
       "text": "guia.guiacriolla.otrosmundos.asmodeo.text",
       "icons": [
@@ -118,6 +127,25 @@
         "otrosmundos:concha_vacio",
         "otrosmundos:cola_gecko"
       ]
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.nether2",
+      "text": "guia.guiacriolla.otrosmundos.nether2.text",
+      "icons": [
+        "otrosmundos:pluma_fenix",
+        "otrosmundos:pluma_fenix",
+        "minecraft:blaze_powder",
+        "minecraft:lava_bucket",
+        "minecraft:soul_lantern"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.otrosmundos.end2",
+      "text": "guia.guiacriolla.otrosmundos.end2.text",
+      "icons": [
+        "minecraft:ender_pearl"
+      ],
+      "entity": "otrosmundos:mariposa_ender"
     }
   ]
 }

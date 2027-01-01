@@ -1,0 +1,98 @@
+{
+  "order": 57,
+  "icon": "minecraft:golden_apple",
+  "title": "guia.guiacriolla.cuentos",
+  "requires": [
+    "otrosmundos"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.cuentos.pegaso",
+      "text": "guia.guiacriolla.cuentos.pegaso.text",
+      "icons": [
+        "minecraft:golden_apple"
+      ],
+      "entity": "otrosmundos:pegaso",
+      "zoom": 0.8
+    },
+    {
+      "title": "guia.guiacriolla.cuentos.espantapajaros",
+      "text": "guia.guiacriolla.cuentos.espantapajaros.text",
+      "icons": [
+        "minecraft:hay_block"
+      ],
+      "entity": "otrosmundos:espantapajaros",
+      "zoom": 1.0
+    },
+    {
+      "title": "guia.guiacriolla.cuentos.basilisco",
+      "text": "guia.guiacriolla.cuentos.basilisco.text",
+      "icons": [
+        "minecraft:shield"
+      ],
+      "entity": "otrosmundos:basilisco",
+      "zoom": 0.95
+    },
+    {
+      "title": "guia.guiacriolla.cuentos.mimico",
+      "text": "guia.guiacriolla.cuentos.mimico.text",
+      "icons": [
+        "minecraft:chest"
+      ],
+      "entity": "otrosmundos:mimico"
+    },
+    {
+      "title": "guia.guiacriolla.cuentos.jackalope",
+      "text": "guia.guiacriolla.cuentos.jackalope.text",
+      "icons": [
+        "minecraft:milk_bucket"
+      ],
+      "entity": "otrosmundos:jackalope",
+      "zoom": 1.2
+    },
+    {
+      "title": "guia.guiacriolla.cuentos.gnomo",
+      "text": "guia.guiacriolla.cuentos.gnomo.text",
+      "icons": [
+        "minecraft:bread"
+      ],
+      "entity": "otrosmundos:gnomo",
+      "zoom": 1.2
+    },
+    {
+      "title": "guia.guiacriolla.cuentos.hongo_andante",
+      "text": "guia.guiacriolla.cuentos.hongo_andante.text",
+      "icons": [
+        "minecraft:bowl"
+      ],
+      "entity": "otrosmundos:hongo_andante"
+    },
+    {
+      "title": "guia.guiacriolla.cuentos.yeti",
+      "text": "guia.guiacriolla.cuentos.yeti.text",
+      "icons": [
+        "minecraft:cookie"
+      ],
+      "entity": "otrosmundos:yeti",
+      "zoom": 1.0
+    },
+    {
+      "title": "guia.guiacriolla.cuentos.nessie",
+      "text": "guia.guiacriolla.cuentos.nessie.text",
+      "icons": [
+        "minecraft:cod"
+      ],
+      "entity": "otrosmundos:nessie",
+      "zoom": 0.65
+    },
+    {
+      "title": "guia.guiacriolla.cuentos.ent",
+      "text": "guia.guiacriolla.cuentos.ent.text",
+      "icons": [
+        "minecraft:bone_meal"
+      ],
+      "entity": "otrosmundos:ent",
+      "zoom": 1.0
+    }
+  ]
+}

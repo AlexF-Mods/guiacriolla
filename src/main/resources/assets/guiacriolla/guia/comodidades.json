@@ -1,0 +1,35 @@
+{
+  "order": 92,
+  "icon": "minecraft:chest",
+  "title": "guia.guiacriolla.comodidades",
+  "requires": [
+    "todoenorden"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.comodidades.sort",
+      "text": "guia.guiacriolla.comodidades.sort.text",
+      "icons": [
+        "minecraft:chest"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.comodidades.deposit",
+      "text": "guia.guiacriolla.comodidades.deposit.text",
+      "icons": [
+        "minecraft:barrel",
+        "minecraft:chest"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.comodidades.carry",
+      "text": "guia.guiacriolla.comodidades.carry.text",
+      "icons": [
+        "minecraft:chest"
+      ],
+      "requires": [
+        "arriero"
+      ]
+    }
+  ]
+}

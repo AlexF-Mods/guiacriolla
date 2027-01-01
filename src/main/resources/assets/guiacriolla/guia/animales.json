@@ -17,6 +17,14 @@
       "entity": "faunacriolla:chiguiro"
     },
     {
+      "title": "guia.guiacriolla.animales.baile",
+      "text": "guia.guiacriolla.animales.baile.text",
+      "icons": [
+        "minecraft:jukebox",
+        "minecraft:music_disc_cat"
+      ]
+    },
+    {
       "title": "guia.guiacriolla.animales.jaguar",
       "text": "guia.guiacriolla.animales.jaguar.text",
       "icons": [

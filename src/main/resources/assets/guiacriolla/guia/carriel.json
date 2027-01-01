@@ -1,0 +1,43 @@
+{
+  "order": 96,
+  "icon": "carriel:carriel",
+  "title": "guia.guiacriolla.carriel",
+  "requires": [
+    "carriel"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.carriel.satchel",
+      "text": "guia.guiacriolla.carriel.satchel.text",
+      "icons": [
+        "carriel:carriel"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.carriel.travel",
+      "text": "guia.guiacriolla.carriel.travel.text",
+      "icons": [
+        "carriel:alpargatas",
+        "carriel:alpargatas",
+        "carriel:ruana_abuela",
+        "carriel:caracola",
+        "carriel:pluma_del_viento",
+        "carriel:frasco_de_cocuyos",
+        "carriel:iman"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.carriel.fight",
+      "text": "guia.guiacriolla.carriel.fight.text",
+      "icons": [
+        "carriel:escapulario",
+        "carriel:escapulario",
+        "carriel:ojo_de_venado",
+        "carriel:piedra_de_rayo",
+        "carriel:pectoral",
+        "carriel:sombrero_aguadeno",
+        "carriel:herradura"
+      ]
+    }
+  ]
+}

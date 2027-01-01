@@ -31,9 +31,14 @@
 	},
 	"suggests": {
 		"areatools": "*",
+		"arriero": "*",
+		"carriel": "*",
+		"cerrojo": "*",
 		"ciudadcriolla": "*",
 		"comerciocriollo": "*",
 		"faunacriolla": "*",
+		"faunamundial": "*",
+		"fotocriolla": "*",
 		"garage": "*",
 		"gastronomia": "*",
 		"homestead": "*",
@@ -41,7 +46,9 @@
 		"metro": "*",
 		"mitosyfauna": "*",
 		"musicacriolla": "*",
+		"otrosmundos": "*",
 		"pueblocriollo": "*",
-		"puebloyparamo": "*"
+		"puebloyparamo": "*",
+		"todoenorden": "*"
 	}
 }

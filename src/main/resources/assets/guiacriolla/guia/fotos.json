@@ -1,0 +1,27 @@
+{
+  "order": 94,
+  "icon": "fotocriolla:camara",
+  "title": "guia.guiacriolla.fotos",
+  "requires": [
+    "fotocriolla"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.fotos.shoot",
+      "text": "guia.guiacriolla.fotos.shoot.text",
+      "icons": [
+        "fotocriolla:camara",
+        "minecraft:paper"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.fotos.hang",
+      "text": "guia.guiacriolla.fotos.hang.text",
+      "icons": [
+        "minecraft:item_frame",
+        "minecraft:cartography_table",
+        "minecraft:map"
+      ]
+    }
+  ]
+}
