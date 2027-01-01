@@ -375,7 +375,7 @@
   "guia.guiacriolla.fotos.hang": "Hanging and copying",
   "guia.guiacriolla.fotos.hang.text": "Photos fit in an item frame.\n\nTo copy one, use a cartography table with an empty map.",
   "guia.guiacriolla.fotos.enlarger": "Your own pictures",
-  "guia.guiacriolla.fotos.enlarger.text": "The photo enlarger prints PNG or JPG pictures from your computer.\n\nPick one from the list, or drop it on the window. It can be up to 4 frames wide or tall, and uses one paper for each.",
+  "guia.guiacriolla.fotos.enlarger.text": "The photo enlarger prints PNG or JPG pictures from your computer or the internet.\n\nPick one from the list, drop it on the window or paste its link. It can be up to 4 frames wide or tall, and uses one paper for each.",
   "guia.guiacriolla.fotos.poster": "Posters",
   "guia.guiacriolla.fotos.poster.text": "Right-click a clear wall to hang one. It needs no frames.\n\nOne hit takes it all down.",
   "guia.guiacriolla.carriel": "The satchel",

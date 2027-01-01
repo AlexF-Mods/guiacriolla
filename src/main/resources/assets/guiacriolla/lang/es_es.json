@@ -375,7 +375,7 @@
   "guia.guiacriolla.fotos.hang": "Colgar y copiar",
   "guia.guiacriolla.fotos.hang.text": "La foto cabe en un marco.\n\nPara copiarla, usa la mesa de cartografía con un mapa vacío.",
   "guia.guiacriolla.fotos.enlarger": "Tus propias imágenes",
-  "guia.guiacriolla.fotos.enlarger.text": "La ampliadora imprime imágenes PNG o JPG de tu ordenador.\n\nElige una de la lista, o arrástrala a la ventana. Puede ocupar hasta 4 marcos de lado y gasta un papel por cada uno.",
+  "guia.guiacriolla.fotos.enlarger.text": "La ampliadora imprime imágenes PNG o JPG de tu ordenador o de internet.\n\nElige una de la lista, arrástrala a la ventana o pega su enlace. Puede ocupar hasta 4 marcos de lado y gasta un papel por cada uno.",
   "guia.guiacriolla.fotos.poster": "Ampliaciones",
   "guia.guiacriolla.fotos.poster.text": "Clic derecho en una pared libre para colgarla. No necesita marcos.\n\nUn golpe la descuelga entera.",
   "guia.guiacriolla.carriel": "El carriel",
