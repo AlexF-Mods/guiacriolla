@@ -1,0 +1,43 @@
+{
+  "order": 102,
+  "icon": "ferreteria:motosierra",
+  "title": "guia.guiacriolla.ferreteria",
+  "requires": [
+    "ferreteria"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.ferreteria.cut",
+      "text": "guia.guiacriolla.ferreteria.cut.text",
+      "icons": [
+        "ferreteria:motosierra",
+        "ferreteria:martillo_neumatico"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ferreteria.reach",
+      "text": "guia.guiacriolla.ferreteria.reach.text",
+      "icons": [
+        "ferreteria:pistola_clavos",
+        "minecraft:iron_nugget",
+        "ferreteria:gancho"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ferreteria.dark",
+      "text": "guia.guiacriolla.ferreteria.dark.text",
+      "icons": [
+        "ferreteria:linterna",
+        "ferreteria:visor_nocturno",
+        "ferreteria:detector"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.ferreteria.drone",
+      "text": "guia.guiacriolla.ferreteria.drone.text",
+      "icons": [
+        "ferreteria:dron"
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@ Fabric, Minecraft 26.3, Java 25. Un libro que explica dentro del juego los mods 
 
 ## Qué trae
 
-- **La guía.** Clic derecho para abrirla. Tiene un índice y veintitrés capítulos, con los ítems de cada tema y los mitos, animales, comerciantes, vehículos y trenes dibujados en vivo.
+- **La guía.** Clic derecho para abrirla. Tiene un índice y veintisiete capítulos, con los ítems de cada tema y los mitos, animales, comerciantes, vehículos y trenes dibujados en vivo.
 - **Solo lo que tienes.** Un capítulo aparece si su mod está instalado; los demás no se ven.
 - **Recetas a la vista.** Los mods del pack no desbloquean sus recetas por su cuenta, así que el libro de recetas del juego no las mostraba. Este mod las añade todas al entrar.
 - **Cinco idiomas:** inglés y español de Colombia, México, España y Argentina.
@@ -15,6 +15,9 @@ Cada jugador recibe una guía la primera vez que entra, y solo esa vez. Si la pi
 |---|---|
 | Primeros pasos | Ninguno |
 | Máquinas de obra | `maquinaria` |
+| Volar | `aerocriollo` |
+| Ferretería | `ferreteria` |
+| Armería | `armeria` |
 | Tesoros y tumbas | `guacas` para el botín y `camposanto` para la tumba |
 | Pesos y comercio, Encargos | `comerciocriollo` |
 | Pueblos y caminos | `pueblocriollo` |
@@ -35,6 +38,7 @@ Cada jugador recibe una guía la primera vez que entra, y solo esa vez. Si la pi
 | Juegos | `juegoscriollos` |
 | Tu casa | `homestead` o `puebloyparamo` |
 | Martillos | `areatools` |
+| Luz Criolla | `iris` en el cliente. El paquete es opcional |
 
 ## Controles
 

@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import io.github.alexf6.guiacriolla.logic.GuideChapter;
+import io.github.alexf6.guiacriolla.logic.GuideFilter;
 import io.github.alexf6.guiacriolla.logic.GuideParser;
 import java.io.IOException;
 import java.io.Reader;
@@ -40,6 +41,14 @@ class GuideContentTest {
                 throw new UncheckedIOException(e);
             }
         }).toList();
+    }
+
+    @Test
+    void lightingChapterOnlyNeedsIrisOnTheClient() throws IOException {
+        GuideChapter lighting = chapters().stream()
+                .filter(chapter -> chapter.id().equals("luzcriolla.json")).findFirst().orElseThrow();
+        assertTrue(GuideFilter.visible(List.of(lighting), mod -> false).isEmpty());
+        assertEquals(List.of(lighting), GuideFilter.visible(List.of(lighting), "iris"::equals));
     }
 
     @Test

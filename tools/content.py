@@ -2,11 +2,11 @@
 
 En el texto, un salto de línea es un párrafo nuevo y \\f pasa de página. Las cifras son las de la configuración por defecto de cada mod.
 """
-CC, FC, GA, GG, HS, MF, MC, PC, PP, AT, JC, MT, CI, OM, FM, TO, AR, FO, CL, CE, GU, CS, MO, MQ = ("comerciocriollo", "faunacriolla", "garage", "gastronomia", "homestead",
+CC, FC, GA, GG, HS, MF, MC, PC, PP, AT, JC, MT, CI, OM, FM, TO, AR, FO, CL, CE, GU, CS, MO, MQ, AE, FE, AM = ("comerciocriollo", "faunacriolla", "garage", "gastronomia", "homestead",
                                           "mitosyfauna", "musicacriolla", "pueblocriollo", "puebloyparamo", "areatools",
                                           "juegoscriollos", "metro", "ciudadcriolla", "otrosmundos",
                                           "faunamundial", "todoenorden", "arriero", "fotocriolla", "carriel",
-                                          "cerrojo", "guacas", "camposanto", "mochila", "maquinaria")
+                                          "cerrojo", "guacas", "camposanto", "mochila", "maquinaria", "aerocriollo", "ferreteria", "armeria")
 
 
 def e(key, title, text, icons=(), entity=None, requires=(), zoom=None):
@@ -846,11 +846,86 @@ CHAPTERS = [
            "Feed TNT to a hen and she'll lay eggs that explode where they land.\n\nIf you hit her, she drops a lit one. Keep her away from your house."),
           [f"{MQ}:huevo_dinamita"], entity=f"{MQ}:gallina_dinamitera"),
     ]),
+    dict(id="aerocriollo", order=101, icon=f"{AE}:globo", title=("Volar", "Flying"), requires=[AE], entries=[
+        e("basics", ("Antes de despegar", "Before takeoff"),
+          ("El ratón marca el rumbo. Clic derecho con carbón para cargar y con hierro para reparar. Agachado, clic derecho para ver el baúl.\n\nLos golpes dañan el casco. Si saltas en vuelo, bajas en paracaídas.",
+           "Steer with the mouse. Right-click with coal to fuel and with iron to repair. Sneak and click to open the trunk.\n\nCrashes damage the hull. If you jump out in flight, you come down by parachute."),
+          ["minecraft:coal", "minecraft:iron_ingot"]),
+        e("paraglider", ("Parapente", "Paraglider"),
+          ("Salta desde un sitio alto y úsalo en el aire. No gasta combustible, pero solo baja.\n\nW acelera y S frena. Al aterrizar vuelve a tu inventario.",
+           "Jump off somewhere high and use it in mid-air. It needs no fuel, but only goes down.\n\nW speeds up and S slows down. It returns to your inventory when you land."),
+          [f"{AE}:parapente"]),
+        e("balloon", ("Globo", "Hot-air balloon"),
+          ("Lleva a 4. Espacio calienta el aire y sube; Control lo suelta y baja.\n\nEl viento cambia con la altura: sube o baja hasta que te lleve a donde quieres.",
+           "Carries 4. Space heats the air to climb; Ctrl vents it to descend.\n\nThe wind changes with height: climb or descend until it takes you where you want."),
+          [f"{AE}:globo"]),
+        e("helicopter", ("Helicóptero", "Helicopter"),
+          ("Lleva a 3 y aterriza en cualquier sitio. Espacio sube, Control baja y W A S D mueven.\n\nGasta mucho: un carbón dura 27 segundos.",
+           "Carries 3 and lands anywhere. Space climbs, Ctrl descends and W A S D move.\n\nIt's thirsty: one coal lasts 27 seconds."),
+          [f"{AE}:helicoptero"]),
+        e("plane", ("Avioneta", "Small plane"),
+          ("La más rápida. Mantén W unos 30 bloques en llano y mira arriba para despegar.\n\nPara aterrizar, baja poco a poco y frena con S.",
+           "The fastest. Hold W for about 30 flat blocks and look up to take off.\n\nTo land, come down gently and brake with S."),
+          [f"{AE}:avioneta"]),
+    ]),
+    dict(id="ferreteria", order=102, icon=f"{FE}:motosierra", title=("Ferretería", "Hardware store"), requires=[FE], entries=[
+        e("cut", ("Cortar y picar", "Cutting and drilling"),
+          ("• Motosierra: corta un tronco y cae el árbol entero. Agachado, solo ese.\n• Martillo neumático: rompe piedra casi al instante.",
+           "• Chainsaw: cut one log and the whole tree falls. Sneak to cut just that one.\n• Jackhammer: breaks stone almost instantly."),
+          [f"{FE}:motosierra", f"{FE}:martillo_neumatico"]),
+        e("reach", ("Llegar lejos", "Reaching far"),
+          ("• Pistola de clavos: pone a 24 bloques el bloque de tu otra mano. Gasta pepitas de hierro.\n• Gancho: mantén el clic derecho y tira de ti hasta 32 bloques.",
+           "• Nail gun: places the block in your other hand up to 24 blocks away. Uses iron nuggets.\n• Grappling hook: hold right-click and it pulls you up to 32 blocks."),
+          [f"{FE}:pistola_clavos", "minecraft:iron_nugget", f"{FE}:gancho"]),
+        e("dark", ("A oscuras", "In the dark"),
+          ("• Linterna: clic para encenderla. Ilumina donde miras.\n• Visor nocturno: en la cabeza, media hora. Se recarga con redstone en un yunque.\n• Detector: pita más rápido cerca de una mena.",
+           "• Flashlight: click to switch it on. It lights up where you look.\n• Night-vision goggles: worn on the head, half an hour. Recharge with redstone on an anvil.\n• Detector: beeps faster near ore."),
+          [f"{FE}:linterna", f"{FE}:visor_nocturno", f"{FE}:detector"]),
+        e("drone", ("Dron", "Drone"),
+          ("Clic para despegar y ver por su cámara. W A S D mueven, Espacio sube y Control baja.\n\nAgáchate para traerlo. Tu cuerpo se queda quieto: escóndete antes.",
+           "Click to take off and see through its camera. W A S D move, Space climbs and Ctrl descends.\n\nSneak to bring it back. Your body stays put: hide first."),
+          [f"{FE}:dron"]),
+    ]),
+    dict(id="armeria", order=103, icon=f"{AM}:revolver", title=("Armería", "Gunsmith"), requires=[AM], entries=[
+        e("use", ("Cómo se usan", "How to use them"),
+          ("Clic derecho dispara; vacía, recarga. R recarga antes.\n\nAgáchate para apuntar: acerca la vista y se desvía menos.\n\nNo hieren a otros jugadores, salvo que el servidor lo permita.",
+           "Right-click fires; when empty, it reloads. R reloads early.\n\nSneak to aim: it zooms in and the shot strays less.\n\nThey don't hurt other players unless the server allows it."),
+          ["minecraft:gunpowder"]),
+        e("guns", ("Revólver, escopeta y rifle", "Revolver, shotgun and rifle"),
+          ("• Revólver: 6 tiros rápidos.\n• Escopeta: 2 tiros, demoledora de cerca.\n• Rifle de caza: 4 tiros muy lejos, con mira.",
+           "• Revolver: 6 quick shots.\n• Shotgun: 2 shots, devastating up close.\n• Hunting rifle: 4 very long shots, with a scope."),
+          [f"{AM}:revolver", f"{AM}:bala", f"{AM}:escopeta", f"{AM}:cartucho", f"{AM}:rifle_caza", f"{AM}:bala_rifle"]),
+        e("odd", ("Bengalas, pintura y dardos", "Flares, paint and darts"),
+          ("• Bengalas: una luz en el cielo que marca a las criaturas.\n• Pintura: tiñe ovejas y sirve para jugar. Lleva un tinte en la otra mano para elegir el color.\n• Dardos: dejan casi quieta a una criatura.",
+           "• Flares: a light in the sky that marks mobs.\n• Paint: dyes sheep and is made for games. Carry a dye in your other hand to choose the colour.\n• Darts: leave a mob almost still."),
+          [f"{AM}:pistola_bengalas", f"{AM}:bengala", f"{AM}:pistola_pintura", f"{AM}:bola_pintura", f"{AM}:rifle_dardos", f"{AM}:dardo"]),
+    ]),
     dict(id="herramientas", order=100, icon=f"{AT}:diamond_hammer", title=("Martillos", "Hammers"), requires=[AT], entries=[
         e("tools", ("Martillos y excavadores", "Hammers and excavators"),
           ("Rompen 3 × 3 bloques de un golpe. El martillo, piedra; el excavador, tierra y arena.\n\n• Agacharse al romper: un solo bloque.\n• Agacharse + clic derecho: cambia entre plano (3 × 3), ancho (5 × 5) y profundo (3 × 3 × 3).",
            "They break 3 × 3 blocks in one hit. The hammer is for stone; the excavator, for dirt and sand.\n\n• Sneak while breaking: a single block.\n• Sneak + right-click: switch between flat (3 × 3), wide (5 × 5) and deep (3 × 3 × 3)."),
           [f"{AT}:iron_hammer", f"{AT}:iron_excavator", f"{AT}:diamond_hammer", f"{AT}:diamond_excavator"]),
+    ]),
+    dict(id="luzcriolla", order=105, icon="minecraft:lantern", title=("Luz Criolla", "Luz Criolla"),
+         requires=["iris"], entries=[
+        e("enable", ("Cómo activarlo", "How to enable it"),
+          ("Luz Criolla es un paquete de shaders opcional. Solo cambia lo que ves en tu pantalla.\n\n"
+           "Con Iris y Sodium instalados, coloca el ZIP en shaderpacks sin descomprimirlo. "
+           "Elige Luz Criolla en el menú de shaders de Iris.",
+           "Luz Criolla is an optional shader pack. It only changes what you see on your screen.\n\n"
+           "With Iris and Sodium installed, put the ZIP in shaderpacks without extracting it. "
+           "Select Luz Criolla in the Iris shader menu."),
+          ["minecraft:lantern"]),
+        e("profiles", ("Qué perfil elegir", "Choosing a profile"),
+          ("Medio añade sombras suaves, viento y un halo alrededor de las lámparas. "
+           "Si el juego va a tirones, prueba Bajo para conservar la luz cálida.\n\n"
+           "Alto es experimental y añade reflejos del cielo en el agua y rayos de sol. "
+           "Referencia sirve para comparar la misma escena sin estos efectos.",
+           "Medium adds soft shadows, wind and a glow around lamps. "
+           "If the game stutters, try Low to keep the warm light.\n\n"
+           "High is experimental and adds sky reflections on water and sun rays. "
+           "Use Reference to compare the same scene without these effects."),
+          ["minecraft:sunflower", "minecraft:water_bucket"]),
     ]),
 ]
 
@@ -879,7 +954,11 @@ REGIONAL = {
               "La sala": "El salón", "Estufa": "Cocina", "Lavaplatos": "Fregadero", "Mesón y gabinete": "Encimera y armario",
               "Tina": "Bañera", "Lavamanos": "Lavabo", "abre la llave": "abre el grifo", "sueltas el agua": "tiras de la cadena",
               "Vende tortas y amasijos": "Vende tartas y bollos", "espacios de carga en el platón": "espacios en la caja de carga"},
-    "es_ar": {"si la llevas guardada": "si la llevás guardada", "Mira abajo o arriba": "Mirá abajo o arriba", "hacia donde miras": "hacia donde mirás", "si te alejas": "si te alejás", "Si la golpeas": "Si la golpeás", "Aléjala": "Alejala", "Dale dinamita": "Dale dinamita", "Déjalos en su sitio": "Dejalos en su lugar", "uno, agáchate: solo te llevas": "uno, agachate: solo te llevás", "Solo la abres tú": "Solo la abrís vos", "Recibes una esquela: su": "Recibís un aviso fúnebre: su", "Si la pierdes, escribe /tumbas": "Si lo perdés, escribí /tumbas", "Elige una de la lista, arrástrala": "Elegí una de la lista, arrastrala", "o pega su enlace": "o pegá su enlace", "de tu computador": "de tu computadora", "Puedes tener 3": "Podés tener 3", "Cárgala con flechas": "Cargala con flechas", "Con un cubo da": "Con un balde da", "con un cubo vacío": "con un balde vacío", "no lo mires": "no lo mires", "Lleva papel": "Llevá papel", "suéltalo": "soltalo", "Pon música": "Poné música", "te acercas": "te acercás", "caminas": "caminás", "eliges": "elegís", "Recibes": "Recibís", "pasas frío": "pasás frío", "usa la mesa": "usá la mesa", "llevas en": "llevás en", "cubo de agua": "balde de agua", "va en barca": "va en bote", "confía en ti": "confía en vos", "canta para ti": "canta para vos", "retrocede.": "retrocedé.",
+    "es_ar": {"Salta desde un": "Saltá desde un", "Si saltas en vuelo, bajas": "Si saltás en vuelo, bajás", "altura: sube o baja": "altura: subí o bajá",
+              "a donde quieres": "a donde querés", "Para aterrizar, baja": "Para aterrizar, bajá", "y frena con": "y frená con", "mantén el clic": "mantené el clic",
+              "escóndete": "escondete", "Lleva un tinte": "Llevá un tinte", "coloca el ZIP": "colocá el ZIP",
+              "Elige Luz Criolla": "Elegí Luz Criolla", "prueba Bajo": "probá Bajo",
+              "si la llevas guardada": "si la llevás guardada", "Mira abajo o arriba": "Mirá abajo o arriba", "hacia donde miras": "hacia donde mirás", "si te alejas": "si te alejás", "Si la golpeas": "Si la golpeás", "Aléjala": "Alejala", "Dale dinamita": "Dale dinamita", "Déjalos en su sitio": "Dejalos en su lugar", "uno, agáchate: solo te llevas": "uno, agachate: solo te llevás", "Solo la abres tú": "Solo la abrís vos", "Recibes una esquela: su": "Recibís un aviso fúnebre: su", "Si la pierdes, escribe /tumbas": "Si lo perdés, escribí /tumbas", "Elige una de la lista, arrástrala": "Elegí una de la lista, arrastrala", "o pega su enlace": "o pegá su enlace", "de tu computador": "de tu computadora", "Puedes tener 3": "Podés tener 3", "Cárgala con flechas": "Cargala con flechas", "Con un cubo da": "Con un balde da", "con un cubo vacío": "con un balde vacío", "no lo mires": "no lo mires", "Lleva papel": "Llevá papel", "suéltalo": "soltalo", "Pon música": "Poné música", "te acercas": "te acercás", "caminas": "caminás", "eliges": "elegís", "Recibes": "Recibís", "pasas frío": "pasás frío", "usa la mesa": "usá la mesa", "llevas en": "llevás en", "cubo de agua": "balde de agua", "va en barca": "va en bote", "confía en ti": "confía en vos", "canta para ti": "canta para vos", "retrocede.": "retrocedé.",
               "apártate": "apartate", "mira el": "mirá el", "no vas": "no vas", "Cada golpe se ve venir: mira el gesto y apártate": "Cada golpe se ve venir: mirá el gesto y apartate", "• Llantas": "• Cubiertas", "tienes": "tenés", "Tienes": "Tenés", "Pasa las": "Pasá las", "Señala": "Señalá", "pierdes": "perdés",
               "haz": "hacé", "Haz": "Hacé", "Búscalas": "Buscalas", "Busca un": "Buscá un", "cumple": "cumplí", "Gasta los": "Gastá los",
               "Ahorra": "Ahorrá", "lleva encargos": "llevá encargos", "abre el": "abrí el", "míralos": "miralos",

@@ -3,13 +3,15 @@
 ## [1.0.0] - Sin publicar
 
 ### Añadido
+- Capítulo de Luz Criolla con los perfiles de iluminación, visible si el cliente tiene Iris.
+- Capítulos de volar, ferretería y armería.
 - Capítulo de máquinas de obra y página de las mochilas.
 - Capítulo de tesoros y tumbas: el botín propio de cada jugador y qué hacer al morir.
 - Páginas de la ampliadora, las ampliaciones, el mojón, la torreta, la mina, la trampa de red y las llaves de confianza.
 - Capítulos de seres de cuento, orden y carga, fotos, el carriel y cuidar la casa, y páginas de los animales nuevos, con Tuki y los chigüiros que bailan.
 - Capítulo de jefes y otros mundos, con el kraken, los altares, las reliquias y los animales del Nether y del End, y capítulo de animales del mundo.
 - Páginas del cajero automático, el taxi, el autobús, la bicicleta, las ciudades naturales y los retos ordenados por dificultad.
-- La guía: un libro con índice y veintitrés capítulos sobre los mods del pack. Solo muestra los mods instalados.
+- La guía: un libro con índice y veintisiete capítulos sobre los mods del pack. Solo muestra los mods instalados.
 - Páginas del pueblo cafetero, del costero, del pueblo del desierto, del boyacense y de la ranchería en el capítulo de pueblos.
 - Página de los discos de joropo, bambuco y currulao en el capítulo de música.
 - Capítulo de juegos: tejo, rana, trompo, cometa y con quién jugar.

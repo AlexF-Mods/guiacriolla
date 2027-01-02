@@ -1,0 +1,46 @@
+{
+  "order": 101,
+  "icon": "aerocriollo:globo",
+  "title": "guia.guiacriolla.aerocriollo",
+  "requires": [
+    "aerocriollo"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.aerocriollo.basics",
+      "text": "guia.guiacriolla.aerocriollo.basics.text",
+      "icons": [
+        "minecraft:coal",
+        "minecraft:iron_ingot"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.aerocriollo.paraglider",
+      "text": "guia.guiacriolla.aerocriollo.paraglider.text",
+      "icons": [
+        "aerocriollo:parapente"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.aerocriollo.balloon",
+      "text": "guia.guiacriolla.aerocriollo.balloon.text",
+      "icons": [
+        "aerocriollo:globo"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.aerocriollo.helicopter",
+      "text": "guia.guiacriolla.aerocriollo.helicopter.text",
+      "icons": [
+        "aerocriollo:helicoptero"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.aerocriollo.plane",
+      "text": "guia.guiacriolla.aerocriollo.plane.text",
+      "icons": [
+        "aerocriollo:avioneta"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "order": 103,
+  "icon": "armeria:revolver",
+  "title": "guia.guiacriolla.armeria",
+  "requires": [
+    "armeria"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.armeria.use",
+      "text": "guia.guiacriolla.armeria.use.text",
+      "icons": [
+        "minecraft:gunpowder"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.armeria.guns",
+      "text": "guia.guiacriolla.armeria.guns.text",
+      "icons": [
+        "armeria:revolver",
+        "armeria:bala",
+        "armeria:escopeta",
+        "armeria:cartucho",
+        "armeria:rifle_caza",
+        "armeria:bala_rifle"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.armeria.odd",
+      "text": "guia.guiacriolla.armeria.odd.text",
+      "icons": [
+        "armeria:pistola_bengalas",
+        "armeria:bengala",
+        "armeria:pistola_pintura",
+        "armeria:bola_pintura",
+        "armeria:rifle_dardos",
+        "armeria:dardo"
+      ]
+    }
+  ]
+}

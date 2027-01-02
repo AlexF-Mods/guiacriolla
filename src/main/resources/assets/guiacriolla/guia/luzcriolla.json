@@ -1,0 +1,25 @@
+{
+  "order": 105,
+  "icon": "minecraft:lantern",
+  "title": "guia.guiacriolla.luzcriolla",
+  "requires": [
+    "iris"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.luzcriolla.enable",
+      "text": "guia.guiacriolla.luzcriolla.enable.text",
+      "icons": [
+        "minecraft:lantern"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.luzcriolla.profiles",
+      "text": "guia.guiacriolla.luzcriolla.profiles.text",
+      "icons": [
+        "minecraft:sunflower",
+        "minecraft:water_bucket"
+      ]
+    }
+  ]
+}
