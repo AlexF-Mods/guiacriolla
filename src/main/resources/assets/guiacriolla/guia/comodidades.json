@@ -2,15 +2,15 @@
   "order": 92,
   "icon": "minecraft:chest",
   "title": "guia.guiacriolla.comodidades",
-  "requires": [
-    "todoenorden"
-  ],
   "entries": [
     {
       "title": "guia.guiacriolla.comodidades.sort",
       "text": "guia.guiacriolla.comodidades.sort.text",
       "icons": [
         "minecraft:chest"
+      ],
+      "requires": [
+        "todoenorden"
       ]
     },
     {
@@ -19,6 +19,9 @@
       "icons": [
         "minecraft:barrel",
         "minecraft:chest"
+      ],
+      "requires": [
+        "todoenorden"
       ]
     },
     {
@@ -29,6 +32,18 @@
       ],
       "requires": [
         "arriero"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.comodidades.backpack",
+      "text": "guia.guiacriolla.comodidades.backpack.text",
+      "icons": [
+        "mochila:mochila_tejida",
+        "mochila:mochila_urbana",
+        "mochila:mochila_montana"
+      ],
+      "requires": [
+        "mochila"
       ]
     }
   ]

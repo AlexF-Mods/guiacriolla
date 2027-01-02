@@ -2,11 +2,11 @@
 
 En el texto, un salto de línea es un párrafo nuevo y \\f pasa de página. Las cifras son las de la configuración por defecto de cada mod.
 """
-CC, FC, GA, GG, HS, MF, MC, PC, PP, AT, JC, MT, CI, OM, FM, TO, AR, FO, CL, CE, GU, CS = ("comerciocriollo", "faunacriolla", "garage", "gastronomia", "homestead",
+CC, FC, GA, GG, HS, MF, MC, PC, PP, AT, JC, MT, CI, OM, FM, TO, AR, FO, CL, CE, GU, CS, MO, MQ = ("comerciocriollo", "faunacriolla", "garage", "gastronomia", "homestead",
                                           "mitosyfauna", "musicacriolla", "pueblocriollo", "puebloyparamo", "areatools",
                                           "juegoscriollos", "metro", "ciudadcriolla", "otrosmundos",
                                           "faunamundial", "todoenorden", "arriero", "fotocriolla", "carriel",
-                                          "cerrojo", "guacas", "camposanto")
+                                          "cerrojo", "guacas", "camposanto", "mochila", "maquinaria")
 
 
 def e(key, title, text, icons=(), entity=None, requires=(), zoom=None):
@@ -744,19 +744,23 @@ CHAPTERS = [
            "• Colonial bed: works like any bed and sets your respawn point.\n• Hammock: sleep until dawn without changing it, perfect for traveling.\n\nIn multiplayer, the hammock only skips the night if everyone rests in hammocks."),
           [f"{HS}:cama_colonial", f"{HS}:hamaca"], requires=[HS]),
     ]),
-    dict(id="comodidades", order=92, icon="minecraft:chest", title=("Orden y carga", "Sort and carry"), requires=[TO], entries=[
+    dict(id="comodidades", order=92, icon="minecraft:chest", title=("Orden y carga", "Sort and carry"), requires=[], entries=[
         e("sort", ("Ordenar", "Sorting"),
           ("Clic central sobre la mochila o un cofre, o el botón que sale encima.\n\nLa barra rápida no se toca.",
            "Middle-click your inventory or a chest, or press the button above it.\n\nYour hotbar is left alone."),
-          ["minecraft:chest"]),
+          ["minecraft:chest"], requires=[TO]),
         e("deposit", ("Guardar en los cofres cercanos", "Storing in nearby chests"),
           ("Con la tecla V, lo que ya haya en un cofre cercano se guarda en él.\n\nSi se te acaba lo que llevas en la mano, pasa otro igual de la mochila.",
            "Press V and items that a nearby chest already holds go into it.\n\nWhen the item in your hand runs out, another one moves in from your inventory."),
-          ["minecraft:barrel", "minecraft:chest"]),
+          ["minecraft:barrel", "minecraft:chest"], requires=[TO]),
         e("carry", ("Cargar cofres y animales", "Carrying chests and animals"),
           ("Agachado y con las manos vacías, clic derecho en un cofre lleno o en un animal pequeño.\n\nClic derecho en un bloque para dejarlo.\n\nCuanto más lleno, más despacio caminas.",
            "Sneak with empty hands and right-click a full chest or a small animal.\n\nRight-click a block to put it down.\n\nThe fuller it is, the slower you walk."),
           ["minecraft:chest"], requires=[AR]),
+        e("backpack", ("Mochilas", "Backpacks"),
+          ("Hay tres: tejida, urbana y de montaña, con 18, 36 y 54 espacios. Cada una se hace con la anterior, sin vaciarla.\n\nClic derecho para abrirla, o la tecla B si la llevas guardada. Se ve en tu espalda y se tiñe.",
+           "There are three: woven, city and mountain, with 18, 36 and 54 slots. Each is made from the one before, without emptying it.\n\nRight-click to open it, or press B if it's in your inventory. It shows on your back and can be dyed."),
+          [f"{MO}:mochila_tejida", f"{MO}:mochila_urbana", f"{MO}:mochila_montana"], requires=[MO]),
     ]),
     dict(id="fotos", order=94, icon=f"{FO}:camara", title=("Fotos", "Photos"), requires=[FO], entries=[
         e("shoot", ("Hacer una foto", "Taking a photo"),
@@ -820,6 +824,28 @@ CHAPTERS = [
            "Click a turret, trap, sensor or boundary stone with a key: it spares whoever carries one like it.\n\nA blank key makes a new one."),
           [f"{CE}:llave"]),
     ]),
+    dict(id="maquinaria", order=99, icon=f"{MQ}:retroexcavadora", title=("Máquinas de obra", "Heavy machinery"), requires=[MQ], entries=[
+        e("drive", ("Cómo se manejan", "How to drive them"),
+          ("Clic derecho con carbón para cargarlas y con la mano vacía para subir. W y S avanzan y retroceden; A y D giran.\n\nAgachado, clic derecho para ver el baúl. A golpes se recogen.\n\nNo rompen cofres ni terreno ajeno.",
+           "Right-click with coal to fuel them, and with an empty hand to get in. W and S drive, A and D turn.\n\nSneak and click to open the trunk. Hit them to pick them up.\n\nThey don't break chests or other people's land."),
+          ["minecraft:coal"]),
+        e("backhoe", ("Retroexcavadora", "Backhoe"),
+          ("Mantén Espacio para cavar 3 × 3 y guardar lo que salga.\n\nMira abajo o arriba para hacer rampas.",
+           "Hold Space to dig 3 × 3 and store what comes out.\n\nLook down or up to make ramps."),
+          [f"{MQ}:retroexcavadora"], entity=f"{MQ}:retroexcavadora"),
+        e("borer", ("Tuneladora", "Tunnel borer"),
+          ("Espacio la arranca y la para. Hace sola un túnel recto de 3 × 3; con antorchas en el baúl, lo ilumina.\n\nSe detiene ante el agua, la lava y los huecos, y si te alejas.",
+           "Space starts and stops it. It digs a straight 3 × 3 tunnel by itself, and lights it if the trunk holds torches.\n\nIt stops at water, lava and holes, and if you go too far."),
+          [f"{MQ}:tuneladora", "minecraft:torch"], entity=f"{MQ}:tuneladora"),
+        e("ball", ("Bola de demolición", "Wrecking ball"),
+          ("La pluma gira hacia donde miras. Espacio suelta la bola.\n\nTumba muchos bloques blandos o pocos duros en cada golpe. Lo que cae queda en el piso.",
+           "The boom turns to where you look. Space swings the ball.\n\nEach swing knocks down many soft blocks or a few hard ones. The rubble drops on the floor."),
+          [f"{MQ}:bola_demolicion"]),
+        e("hen", ("Gallina dinamitera", "Dynamite hen"),
+          ("Dale dinamita a una gallina y pondrá huevos que explotan donde caen.\n\nSi la golpeas, suelta uno encendido. Aléjala de tu casa.",
+           "Feed TNT to a hen and she'll lay eggs that explode where they land.\n\nIf you hit her, she drops a lit one. Keep her away from your house."),
+          [f"{MQ}:huevo_dinamita"], entity=f"{MQ}:gallina_dinamitera"),
+    ]),
     dict(id="herramientas", order=100, icon=f"{AT}:diamond_hammer", title=("Martillos", "Hammers"), requires=[AT], entries=[
         e("tools", ("Martillos y excavadores", "Hammers and excavators"),
           ("Rompen 3 × 3 bloques de un golpe. El martillo, piedra; el excavador, tierra y arena.\n\n• Agacharse al romper: un solo bloque.\n• Agacharse + clic derecho: cambia entre plano (3 × 3), ancho (5 × 5) y profundo (3 × 3 × 3).",
@@ -845,7 +871,7 @@ REGIONAL = {
               "un balde": "una cubeta", "o un frasco vacío para llenarlo": "o un frasco vacíos para llenarlos", "Mesón": "Cubierta",
               "Lavamanos y ducha": "Lavabo y regadera", "La ducha apaga": "La regadera apaga",
               "parlante": "altavoz", "Mayús": "Shift"},
-    "es_es": {"de tu computador": "de tu ordenador", "Parquea": "Aparca", "baúl": "maletero", "Baúl": "Maletero", "• Tanque": "• Depósito", "• Llantas": "• Neumáticos", "tiquete": "billete", "parlante": "altavoz", "papa": "patata",
+    "es_es": {"Cómo se manejan": "Cómo se conducen", "36 y 54 espacios": "36 y 54 huecos", "queda en el piso": "queda en el suelo", "Tumba muchos": "Derriba muchos", "de tu computador": "de tu ordenador", "Parquea": "Aparca", "baúl": "maletero", "Baúl": "Maletero", "• Tanque": "• Depósito", "• Llantas": "• Neumáticos", "tiquete": "billete", "parlante": "altavoz", "papa": "patata",
               "Se maneja": "Se conduce", "Manejar un": "Conducir un", "se maneja": "se conduce", "balde": "cubo", "prenden": "encienden",
               "prende": "enciende", "prender": "encender",
               "Casa moderna: 2 pisos": "Casa moderna: 2 plantas", "Apartamentos: 5 pisos": "Bloque de pisos: 5 plantas", "Oficinas: 7 pisos": "Oficinas: 7 plantas",
@@ -853,7 +879,7 @@ REGIONAL = {
               "La sala": "El salón", "Estufa": "Cocina", "Lavaplatos": "Fregadero", "Mesón y gabinete": "Encimera y armario",
               "Tina": "Bañera", "Lavamanos": "Lavabo", "abre la llave": "abre el grifo", "sueltas el agua": "tiras de la cadena",
               "Vende tortas y amasijos": "Vende tartas y bollos", "espacios de carga en el platón": "espacios en la caja de carga"},
-    "es_ar": {"Déjalos en su sitio": "Dejalos en su lugar", "uno, agáchate: solo te llevas": "uno, agachate: solo te llevás", "Solo la abres tú": "Solo la abrís vos", "Recibes una esquela: su": "Recibís un aviso fúnebre: su", "Si la pierdes, escribe /tumbas": "Si lo perdés, escribí /tumbas", "Elige una de la lista, arrástrala": "Elegí una de la lista, arrastrala", "o pega su enlace": "o pegá su enlace", "de tu computador": "de tu computadora", "Puedes tener 3": "Podés tener 3", "Cárgala con flechas": "Cargala con flechas", "Con un cubo da": "Con un balde da", "con un cubo vacío": "con un balde vacío", "no lo mires": "no lo mires", "Lleva papel": "Llevá papel", "suéltalo": "soltalo", "Pon música": "Poné música", "te acercas": "te acercás", "caminas": "caminás", "eliges": "elegís", "Recibes": "Recibís", "pasas frío": "pasás frío", "usa la mesa": "usá la mesa", "llevas en": "llevás en", "cubo de agua": "balde de agua", "va en barca": "va en bote", "confía en ti": "confía en vos", "canta para ti": "canta para vos", "retrocede.": "retrocedé.",
+    "es_ar": {"si la llevas guardada": "si la llevás guardada", "Mira abajo o arriba": "Mirá abajo o arriba", "hacia donde miras": "hacia donde mirás", "si te alejas": "si te alejás", "Si la golpeas": "Si la golpeás", "Aléjala": "Alejala", "Dale dinamita": "Dale dinamita", "Déjalos en su sitio": "Dejalos en su lugar", "uno, agáchate: solo te llevas": "uno, agachate: solo te llevás", "Solo la abres tú": "Solo la abrís vos", "Recibes una esquela: su": "Recibís un aviso fúnebre: su", "Si la pierdes, escribe /tumbas": "Si lo perdés, escribí /tumbas", "Elige una de la lista, arrástrala": "Elegí una de la lista, arrastrala", "o pega su enlace": "o pegá su enlace", "de tu computador": "de tu computadora", "Puedes tener 3": "Podés tener 3", "Cárgala con flechas": "Cargala con flechas", "Con un cubo da": "Con un balde da", "con un cubo vacío": "con un balde vacío", "no lo mires": "no lo mires", "Lleva papel": "Llevá papel", "suéltalo": "soltalo", "Pon música": "Poné música", "te acercas": "te acercás", "caminas": "caminás", "eliges": "elegís", "Recibes": "Recibís", "pasas frío": "pasás frío", "usa la mesa": "usá la mesa", "llevas en": "llevás en", "cubo de agua": "balde de agua", "va en barca": "va en bote", "confía en ti": "confía en vos", "canta para ti": "canta para vos", "retrocede.": "retrocedé.",
               "apártate": "apartate", "mira el": "mirá el", "no vas": "no vas", "Cada golpe se ve venir: mira el gesto y apártate": "Cada golpe se ve venir: mirá el gesto y apartate", "• Llantas": "• Cubiertas", "tienes": "tenés", "Tienes": "Tenés", "Pasa las": "Pasá las", "Señala": "Señalá", "pierdes": "perdés",
               "haz": "hacé", "Haz": "Hacé", "Búscalas": "Buscalas", "Busca un": "Buscá un", "cumple": "cumplí", "Gasta los": "Gastá los",
               "Ahorra": "Ahorrá", "lleva encargos": "llevá encargos", "abre el": "abrí el", "míralos": "miralos",

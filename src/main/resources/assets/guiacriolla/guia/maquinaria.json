@@ -1,0 +1,49 @@
+{
+  "order": 99,
+  "icon": "maquinaria:retroexcavadora",
+  "title": "guia.guiacriolla.maquinaria",
+  "requires": [
+    "maquinaria"
+  ],
+  "entries": [
+    {
+      "title": "guia.guiacriolla.maquinaria.drive",
+      "text": "guia.guiacriolla.maquinaria.drive.text",
+      "icons": [
+        "minecraft:coal"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.maquinaria.backhoe",
+      "text": "guia.guiacriolla.maquinaria.backhoe.text",
+      "icons": [
+        "maquinaria:retroexcavadora"
+      ],
+      "entity": "maquinaria:retroexcavadora"
+    },
+    {
+      "title": "guia.guiacriolla.maquinaria.borer",
+      "text": "guia.guiacriolla.maquinaria.borer.text",
+      "icons": [
+        "maquinaria:tuneladora",
+        "minecraft:torch"
+      ],
+      "entity": "maquinaria:tuneladora"
+    },
+    {
+      "title": "guia.guiacriolla.maquinaria.ball",
+      "text": "guia.guiacriolla.maquinaria.ball.text",
+      "icons": [
+        "maquinaria:bola_demolicion"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.maquinaria.hen",
+      "text": "guia.guiacriolla.maquinaria.hen.text",
+      "icons": [
+        "maquinaria:huevo_dinamita"
+      ],
+      "entity": "maquinaria:gallina_dinamitera"
+    }
+  ]
+}

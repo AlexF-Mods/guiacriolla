@@ -20,8 +20,8 @@ final class Welcome {
      */
     private static final Set<String> PACK = Set.of(GuiaCriollaMod.MOD_ID, "areatools", "arriero", "camposanto",
             "carriel", "cerrojo", "ciudadcriolla", "comerciocriollo", "faunacriolla", "faunamundial", "fotocriolla",
-            "garage", "gastronomia", "guacas", "homestead", "juegoscriollos", "metro", "mitosyfauna", "musicacriolla",
-            "otrosmundos", "pueblocriollo", "puebloyparamo", "todoenorden");
+            "garage", "gastronomia", "guacas", "homestead", "juegoscriollos", "maquinaria", "metro", "mitosyfauna",
+            "mochila", "musicacriolla", "otrosmundos", "pueblocriollo", "puebloyparamo", "todoenorden");
 
     /** Marca guardada con el jugador, también al morir: ya se le dio la guía. */
     private static final AttachmentType<Boolean> RECEIVED = AttachmentRegistry.create(GuiaCriollaMod.id("received"),
