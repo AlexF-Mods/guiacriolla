@@ -27,6 +27,27 @@
       ]
     },
     {
+      "title": "guia.guiacriolla.carriel.more",
+      "text": "guia.guiacriolla.carriel.more.text",
+      "icons": [
+        "carriel:cometa",
+        "carriel:cometa",
+        "carriel:escama_de_basilisco",
+        "carriel:batea",
+        "carriel:cuenco_de_barro",
+        "carriel:espinas_de_chonta",
+        "carriel:molinillo"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.carriel.wings",
+      "text": "guia.guiacriolla.carriel.wings.text",
+      "icons": [
+        "minecraft:elytra",
+        "carriel:cometa"
+      ]
+    },
+    {
       "title": "guia.guiacriolla.carriel.fight",
       "text": "guia.guiacriolla.carriel.fight.text",
       "icons": [
