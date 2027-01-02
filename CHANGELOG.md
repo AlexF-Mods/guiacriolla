@@ -3,6 +3,7 @@
 ## [1.0.0] - Sin publicar
 
 ### Añadido
+- Página de la pista de aterrizaje y el helipuerto, y dónde comprar el mapa de un pueblo.
 - Capítulo de Luz Criolla con los perfiles de iluminación, visible si el cliente tiene Iris.
 - Capítulos de volar, ferretería y armería.
 - Capítulo de máquinas de obra y página de las mochilas.

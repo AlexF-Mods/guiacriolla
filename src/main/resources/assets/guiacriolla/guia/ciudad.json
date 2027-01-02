@@ -57,6 +57,14 @@
       ]
     },
     {
+      "title": "guia.guiacriolla.ciudad.airport",
+      "text": "guia.guiacriolla.ciudad.airport.text",
+      "icons": [
+        "ciudadcriolla:plano_pista_aterrizaje",
+        "ciudadcriolla:plano_helipuerto"
+      ]
+    },
+    {
       "title": "guia.guiacriolla.ciudad.site",
       "text": "guia.guiacriolla.ciudad.site.text",
       "icons": [
@@ -104,11 +112,11 @@
       "text": "guia.guiacriolla.ciudad.facades.text",
       "icons": [
         "ciudadcriolla:estuco_blanco",
-        "ciudadcriolla:estuco_terracota",
         "ciudadcriolla:hormigon_visto",
         "ciudadcriolla:muro_cortina",
         "ciudadcriolla:ventanal",
-        "ciudadcriolla:puerta_cristal",
+        "ciudadcriolla:ventanal_ahumado",
+        "ciudadcriolla:ventanal_esmerilado",
         "ciudadcriolla:azulejo_azul",
         "ciudadcriolla:parque"
       ]

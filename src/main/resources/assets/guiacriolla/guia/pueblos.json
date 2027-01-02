@@ -52,7 +52,8 @@
       "title": "guia.guiacriolla.pueblos.find",
       "text": "guia.guiacriolla.pueblos.find.text",
       "icons": [
-        "minecraft:spyglass"
+        "minecraft:filled_map",
+        "minecraft:compass"
       ]
     }
   ]
