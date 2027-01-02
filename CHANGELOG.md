@@ -6,6 +6,7 @@
 - La puerta de la cabina del metro se abre con la N.
 
 ### Añadido
+- Páginas del minimapa y de la ficha de lo que miras.
 - Página de la tarántula goliat.
 - Páginas de las reliquias nuevas, de volar con armadura y del hacha de leñador.
 - Página de la pista de aterrizaje y el helipuerto, y dónde comprar el mapa de un pueblo.

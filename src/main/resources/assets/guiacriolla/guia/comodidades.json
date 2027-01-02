@@ -25,6 +25,27 @@
       ]
     },
     {
+      "title": "guia.guiacriolla.comodidades.map",
+      "text": "guia.guiacriolla.comodidades.map.text",
+      "icons": [
+        "minecraft:filled_map",
+        "minecraft:compass"
+      ],
+      "requires": [
+        "mapacriollo"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.comodidades.card",
+      "text": "guia.guiacriolla.comodidades.card.text",
+      "icons": [
+        "minecraft:spyglass"
+      ],
+      "requires": [
+        "mirador"
+      ]
+    },
+    {
       "title": "guia.guiacriolla.comodidades.carry",
       "text": "guia.guiacriolla.comodidades.carry.text",
       "icons": [
