@@ -2,11 +2,11 @@
 
 En el texto, un salto de línea es un párrafo nuevo y \\f pasa de página. Las cifras son las de la configuración por defecto de cada mod.
 """
-CC, FC, GA, GG, HS, MF, MC, PC, PP, AT, JC, MT, CI, OM, FM, TO, AR, FO, CL, CE = ("comerciocriollo", "faunacriolla", "garage", "gastronomia", "homestead",
+CC, FC, GA, GG, HS, MF, MC, PC, PP, AT, JC, MT, CI, OM, FM, TO, AR, FO, CL, CE, GU, CS = ("comerciocriollo", "faunacriolla", "garage", "gastronomia", "homestead",
                                           "mitosyfauna", "musicacriolla", "pueblocriollo", "puebloyparamo", "areatools",
                                           "juegoscriollos", "metro", "ciudadcriolla", "otrosmundos",
                                           "faunamundial", "todoenorden", "arriero", "fotocriolla", "carriel",
-                                          "cerrojo")
+                                          "cerrojo", "guacas", "camposanto")
 
 
 def e(key, title, text, icons=(), entity=None, requires=(), zoom=None):
@@ -35,6 +35,16 @@ CHAPTERS = [
           ("Cada mod tiene su pestaña de logros, y cada logro dice qué hacer para conseguirlo. Cuando no sepas qué sigue, míralos ahí.",
            "Each mod has its own advancements tab, and each advancement tells you how to get it. When you don't know what to do next, look there."),
           ["minecraft:writable_book"]),
+    ]),
+    dict(id="tesoros", order=5, icon="minecraft:chest", title=("Tesoros y tumbas", "Loot and graves"), requires=[], entries=[
+        e("share", ("Botín para cada uno", "Loot for everyone"),
+          ("En los cofres del tesoro cada jugador encuentra lo suyo: nadie te quita tu parte.\n\nLos que no has abierto brillan.\n\nDéjalos en su sitio para los demás. Para romper uno, agáchate: solo te llevas tu parte.",
+           "In treasure chests each player finds their own loot: nobody can take your share.\n\nThe ones you haven't opened sparkle.\n\nLeave them for others. To break one, sneak: you only get your share."),
+          ["minecraft:chest", "minecraft:barrel", "minecraft:chest_minecart"], requires=[GU]),
+        e("grave", ("Si te mueres", "If you die"),
+          ("Tus cosas y tu experiencia quedan en una tumba. Solo la abres tú, con clic derecho, y cada cosa vuelve a su casilla.\n\nRecibes una esquela: su flecha apunta a la tumba. Si la pierdes, escribe /tumbas.",
+           "Your items and experience stay in a grave. Only you can open it, with a right-click, and everything goes back to its slot.\n\nYou get a death notice: its arrow points to the grave. If you lose it, type /tumbas."),
+          [f"{CS}:esquela"], requires=[CS]),
     ]),
     dict(id="pesos", order=10, icon=f"{CC}:peso_colombiano", title=("Pesos y comercio", "Pesos and shops"), requires=[CC], entries=[
         e("earn", ("Cómo ganar pesos", "Earning pesos"),
@@ -510,7 +520,7 @@ CHAPTERS = [
            'Oceans. It glows softly and stings.\n\nKelp earns you a slime ball.'),
           ["minecraft:kelp"], f"{FM}:medusa_luna"),
     ]),
-    dict(id="otrosmundos", order=55, icon=f"{OM}:sello_infernal", title=("Jefes y otros mundos", "Bosses and other worlds"), requires=[OM], entries=[
+    dict(id="otrosmundos", order=55, icon=f"{OM}:sello_infernal", title=("Jefes y otros mundos", "Bosses and realms"), requires=[OM], entries=[
         e("fight", ('Pelear contra un jefe', 'Fighting a boss'),
           ('Cada golpe se ve venir: mira el gesto y apártate.\n\nCasi todos quedan aturdidos o cansados en algún momento. Entonces reciben más daño.\n\nCon más jugadores, los jefes de altar tienen más vida.',
            'Every attack has a warning: watch the move and step aside.\n\nMost of them end up stunned or tired at some point. Hit them then.\n\nWith more players, altar bosses have more health.'),
@@ -827,7 +837,7 @@ UI = {
 
 # Diferencias de cada país sobre el español de Colombia (palabra completa)
 REGIONAL = {
-    "es_co": {"Con un cubo da": "Con un balde da", "con un cubo vacío": "con un balde vacío", "cubo de agua": "balde de agua", "va en barca": "va en lancha"},
+    "es_co": {"una esquela: su": "un cartel fúnebre: su", "Si la pierdes, escribe /tumbas": "Si lo pierdes, escribe /tumbas", "Con un cubo da": "Con un balde da", "con un cubo vacío": "con un balde vacío", "cubo de agua": "balde de agua", "va en barca": "va en lancha"},
     "es_mx": {"de tu computador": "de tu computadora", "con un cubo": "con una cubeta", "Con un cubo da": "Con una cubeta da", "con un cubo vacío": "con una cubeta vacía", "cubo de agua": "cubeta de agua", "va en barca": "va en lancha", "Parquea": "Estaciona", "el baúl": "la cajuela", "baúl": "cajuela", "Baúl": "Cajuela", "guacal": "huacal", "tiquete": "boleto",
               "Apartamentos": "Departamentos", "Estación de gasolina": "Gasolinera", "Parqueadero": "Estacionamiento", "la de pare": "la de alto", "la de parqueadero": "la de estacionamiento",
               "paso de peatones": "paso peatonal", "Cristal: muro, ventanal, puerta y barandilla": "Vidrio: fachada, ventanal, puerta y barandal",
@@ -843,7 +853,7 @@ REGIONAL = {
               "La sala": "El salón", "Estufa": "Cocina", "Lavaplatos": "Fregadero", "Mesón y gabinete": "Encimera y armario",
               "Tina": "Bañera", "Lavamanos": "Lavabo", "abre la llave": "abre el grifo", "sueltas el agua": "tiras de la cadena",
               "Vende tortas y amasijos": "Vende tartas y bollos", "espacios de carga en el platón": "espacios en la caja de carga"},
-    "es_ar": {"Elige una de la lista, arrástrala": "Elegí una de la lista, arrastrala", "o pega su enlace": "o pegá su enlace", "de tu computador": "de tu computadora", "Puedes tener 3": "Podés tener 3", "Cárgala con flechas": "Cargala con flechas", "Con un cubo da": "Con un balde da", "con un cubo vacío": "con un balde vacío", "no lo mires": "no lo mires", "Lleva papel": "Llevá papel", "suéltalo": "soltalo", "Pon música": "Poné música", "te acercas": "te acercás", "caminas": "caminás", "eliges": "elegís", "Recibes": "Recibís", "pasas frío": "pasás frío", "usa la mesa": "usá la mesa", "llevas en": "llevás en", "cubo de agua": "balde de agua", "va en barca": "va en bote", "confía en ti": "confía en vos", "canta para ti": "canta para vos", "retrocede.": "retrocedé.",
+    "es_ar": {"Déjalos en su sitio": "Dejalos en su lugar", "uno, agáchate: solo te llevas": "uno, agachate: solo te llevás", "Solo la abres tú": "Solo la abrís vos", "Recibes una esquela: su": "Recibís un aviso fúnebre: su", "Si la pierdes, escribe /tumbas": "Si lo perdés, escribí /tumbas", "Elige una de la lista, arrástrala": "Elegí una de la lista, arrastrala", "o pega su enlace": "o pegá su enlace", "de tu computador": "de tu computadora", "Puedes tener 3": "Podés tener 3", "Cárgala con flechas": "Cargala con flechas", "Con un cubo da": "Con un balde da", "con un cubo vacío": "con un balde vacío", "no lo mires": "no lo mires", "Lleva papel": "Llevá papel", "suéltalo": "soltalo", "Pon música": "Poné música", "te acercas": "te acercás", "caminas": "caminás", "eliges": "elegís", "Recibes": "Recibís", "pasas frío": "pasás frío", "usa la mesa": "usá la mesa", "llevas en": "llevás en", "cubo de agua": "balde de agua", "va en barca": "va en bote", "confía en ti": "confía en vos", "canta para ti": "canta para vos", "retrocede.": "retrocedé.",
               "apártate": "apartate", "mira el": "mirá el", "no vas": "no vas", "Cada golpe se ve venir: mira el gesto y apártate": "Cada golpe se ve venir: mirá el gesto y apartate", "• Llantas": "• Cubiertas", "tienes": "tenés", "Tienes": "Tenés", "Pasa las": "Pasá las", "Señala": "Señalá", "pierdes": "perdés",
               "haz": "hacé", "Haz": "Hacé", "Búscalas": "Buscalas", "Busca un": "Buscá un", "cumple": "cumplí", "Gasta los": "Gastá los",
               "Ahorra": "Ahorrá", "lleva encargos": "llevá encargos", "abre el": "abrí el", "míralos": "miralos",

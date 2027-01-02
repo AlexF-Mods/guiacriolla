@@ -1,0 +1,29 @@
+{
+  "order": 5,
+  "icon": "minecraft:chest",
+  "title": "guia.guiacriolla.tesoros",
+  "entries": [
+    {
+      "title": "guia.guiacriolla.tesoros.share",
+      "text": "guia.guiacriolla.tesoros.share.text",
+      "icons": [
+        "minecraft:chest",
+        "minecraft:barrel",
+        "minecraft:chest_minecart"
+      ],
+      "requires": [
+        "guacas"
+      ]
+    },
+    {
+      "title": "guia.guiacriolla.tesoros.grave",
+      "text": "guia.guiacriolla.tesoros.grave.text",
+      "icons": [
+        "camposanto:esquela"
+      ],
+      "requires": [
+        "camposanto"
+      ]
+    }
+  ]
+}

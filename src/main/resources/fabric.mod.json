@@ -32,6 +32,7 @@
 	"suggests": {
 		"areatools": "*",
 		"arriero": "*",
+		"camposanto": "*",
 		"carriel": "*",
 		"cerrojo": "*",
 		"ciudadcriolla": "*",
@@ -41,6 +42,7 @@
 		"fotocriolla": "*",
 		"garage": "*",
 		"gastronomia": "*",
+		"guacas": "*",
 		"homestead": "*",
 		"juegoscriollos": "*",
 		"metro": "*",
