@@ -3,6 +3,7 @@
 ## [1.0.0] - Sin publicar
 
 ### Añadido
+- Página de la tarántula goliat.
 - Páginas de las reliquias nuevas, de volar con armadura y del hacha de leñador.
 - Página de la pista de aterrizaje y el helipuerto, y dónde comprar el mapa de un pueblo.
 - Capítulo de Luz Criolla con los perfiles de iluminación, visible si el cliente tiene Iris.

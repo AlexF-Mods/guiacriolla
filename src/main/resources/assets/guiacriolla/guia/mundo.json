@@ -115,6 +115,15 @@
       "zoom": 0.8
     },
     {
+      "title": "guia.guiacriolla.mundo.tarantula_goliat",
+      "text": "guia.guiacriolla.mundo.tarantula_goliat.text",
+      "icons": [
+        "minecraft:milk_bucket"
+      ],
+      "entity": "faunamundial:tarantula_goliat",
+      "zoom": 0.6
+    },
+    {
       "title": "guia.guiacriolla.mundo.escarabajo_luminoso",
       "text": "guia.guiacriolla.mundo.escarabajo_luminoso.text",
       "icons": [
