@@ -131,7 +131,7 @@
   "guia.guiacriolla.metro.controller": "Line controller",
   "guia.guiacriolla.metro.controller.text": "Place it within 18 blocks of the track. Right-click it with each cab and coach to store them: metro or tram, not both.\n\nEach train uses 1 cab and up to 2 coaches.\fRight-click with an empty hand to open its screen. Choose a name and fare, then press “Start service”. If something is missing, it tells you there.\n\nYou also collect the pesos there.\n\nIf you change the track or stations, stop the line and start it again.",
   "guia.guiacriolla.metro.drive": "Driving a train",
-  "guia.guiacriolla.metro.drive.text": "Place the cab on the track and right-click to take the driver's seat.\n\n• W: accelerate\n• S: brake and reverse\n• Space: emergency\n• G: doors, stopped\n• K: cab door\n• H: horn\n• Shift: stand up",
+  "guia.guiacriolla.metro.drive.text": "Place the cab on the track and right-click to take the driver's seat.\n\n• W: accelerate\n• S: brake and reverse\n• Space: emergency\n• G: doors, stopped\n• N: cab door\n• H: horn\n• Shift: stand up",
   "guia.guiacriolla.metro.couple": "Coupling coaches",
   "guia.guiacriolla.metro.couple.text": "• Place them right behind the train. Up to 6 cars.\n• To uncouple when stopped: sneak + right-click the joint, empty hand.",
   "guia.guiacriolla.metro.cable": "The metrocable",

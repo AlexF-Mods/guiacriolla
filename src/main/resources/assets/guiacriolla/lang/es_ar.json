@@ -131,7 +131,7 @@
   "guia.guiacriolla.metro.controller": "Controlador de línea",
   "guia.guiacriolla.metro.controller.text": "Ponelo a menos de 18 bloques de la vía. Dale clic derecho con cada cabina y vagón para guardarlos: metro o tranvía, sin mezclar.\n\nCada tren usa 1 cabina y hasta 2 vagones.\fCon la mano vacía abrís su pantalla. Elegí nombre y pasaje, y tocá «Poner en servicio». Si algo falta, ahí lo dice.\n\nAhí también recogés los pesos.\n\nSi cambiás la vía o las estaciones, pará la línea y ponela en servicio otra vez.",
   "guia.guiacriolla.metro.drive": "Manejar un tren",
-  "guia.guiacriolla.metro.drive.text": "Poné la cabina sobre la vía y subite con clic derecho.\n\n• W: acelerar\n• S: frenar y retroceder\n• Espacio: emergencia\n• G: puertas, detenido\n• K: puerta de cabina\n• H: bocina\n• Mayús: levantarse",
+  "guia.guiacriolla.metro.drive.text": "Poné la cabina sobre la vía y subite con clic derecho.\n\n• W: acelerar\n• S: frenar y retroceder\n• Espacio: emergencia\n• G: puertas, detenido\n• N: puerta de cabina\n• H: bocina\n• Mayús: levantarse",
   "guia.guiacriolla.metro.couple": "Enganchar vagones",
   "guia.guiacriolla.metro.couple.text": "• Ponelos justo detrás del tren. Hasta 6 coches.\n• Para soltar, detenido: agacharse + clic derecho en la unión, mano vacía.",
   "guia.guiacriolla.metro.cable": "El metrocable",

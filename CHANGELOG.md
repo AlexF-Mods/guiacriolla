@@ -2,6 +2,9 @@
 
 ## [1.0.0] - Sin publicar
 
+### Cambiado
+- La puerta de la cabina del metro se abre con la N.
+
 ### Añadido
 - Página de la tarántula goliat.
 - Páginas de las reliquias nuevas, de volar con armadura y del hacha de leñador.
